@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Los Jarabos · Pizzería y burger en Añover de Tajo</title>
+<meta name="description" content="Pizzas y hamburguesas en pan de mollete en Añover de Tajo. Pide online para recoger o a domicilio, sin comisiones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#fff7ec;--fg:#231a14;--muted:#7a6a5c;--red:#d63a1f;--red2:#b52c14;--yellow:#ffc43d;--green:#2e7d4f;--line:#f0dfc8;--card:#fff;--disp:"Archivo Black",Impact,sans-serif;--sans:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans)}
+a{color:inherit}
+.demo{background:var(--fg);color:var(--yellow);text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:var(--red);color:#fff}
+header .in{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px}
+.logo{font-family:var(--disp);font-size:24px;text-decoration:none;letter-spacing:.02em}
+.logo span{color:var(--yellow)}
+.logo,.cartbtn{white-space:nowrap}
+@media(max-width:520px){.logo{font-size:20px}.cartbtn{padding:9px 14px;font-size:14px}}
+.cartbtn{background:var(--yellow);color:var(--fg);border:0;border-radius:999px;padding:10px 18px;font:700 15px var(--sans);cursor:pointer;display:flex;gap:8px;align-items:center}
+.cartbtn b{background:var(--fg);color:var(--yellow);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden;padding:60px 20px 110px}
+.hero::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-60px;height:120px;background:var(--bg);border-radius:50% 50% 0 0}
+.hero .in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;position:relative;z-index:1}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}.pizza{display:none}}
+h1,h2,h3{margin:0;line-height:1}
+h1{font-family:var(--disp);font-size:clamp(46px,8vw,96px);text-transform:uppercase;letter-spacing:-.01em}
+h1 span{color:var(--yellow)}
+.hero p{font-size:19px;max-width:520px;opacity:.92}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+.pill{background:rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 26px;font:700 16px var(--sans);cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-y{background:var(--yellow);color:var(--fg)}
+.btn-w{background:#fff;color:var(--red)}
+.btn-r{background:var(--red);color:#fff}
+.pizza{width:min(420px,100%);aspect-ratio:1;border-radius:50%;justify-self:center;position:relative;
+ background:radial-gradient(circle,#f6c14b 0 58%,#e7a43a 59% 64%,#c97b2c 65% 70%,transparent 71%);animation:spin 40s linear infinite;filter:drop-shadow(0 25px 35px rgba(0,0,0,.35))}
+.pizza i{position:absolute;width:15%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e0533a,#a8261a)}
+.pizza i.o{width:6%;background:#2d2a26;box-shadow:inset 0 0 0 4px #4b463f}
+.pizza i.b{width:8%;border-radius:40%;background:#3f8f46}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:70px 20px}.wrap{max-width:1180px;margin:auto}
+h2{font-family:var(--disp);font-size:clamp(34px,5vw,56px);text-transform:uppercase}
+.sub{color:var(--muted);margin:10px 0 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0;position:sticky;top:62px;background:var(--bg);padding:10px 0;z-index:10}
+.tab{border:2px solid var(--fg);background:transparent;border-radius:999px;padding:9px 18px;font:700 14px var(--sans);cursor:pointer;color:var(--fg)}
+.tab.on{background:var(--fg);color:var(--yellow)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:8px;align-content:start;position:relative}
+.item .em{font-size:40px;line-height:1}
+.item h3{font-size:19px;font-weight:700}
+.item p{margin:0;color:var(--muted);font-size:14px;min-height:42px}
+.item .foot{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.price{font-family:var(--disp);font-size:22px}
+.add{width:42px;height:42px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:24px;cursor:pointer;line-height:1}
+.add:hover{background:var(--red2)}
+.badge{position:absolute;top:14px;right:14px;background:var(--yellow);font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.why div{background:var(--fg);color:#fff;border-radius:20px;padding:24px;display:grid;gap:6px}
+.why b{font-family:var(--disp);font-size:20px;color:var(--yellow);text-transform:uppercase}
+.why span{opacity:.8;font-size:14.5px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.rv{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:8px}
+.rv blockquote{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.stars{color:#f0a81a;letter-spacing:2px}
+.who{color:var(--muted);font-size:13px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
+iframe{border:0;width:100%;min-height:320px;height:100%;border-radius:20px}
+footer{background:var(--fg);color:#d8c9b8;padding:36px 20px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+/* carrito */
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:.2s;z-index:40}
+.shade.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:#fff;z-index:50;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.dh h3{font-family:var(--disp);font-size:24px;text-transform:uppercase}
+.x{border:0;background:var(--bg);width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.db{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:12px;align-content:start}
+.line{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700}
+.mode{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mode button{border:2px solid var(--line);background:#fff;border-radius:14px;padding:10px;font:700 14px var(--sans);cursor:pointer}
+.mode button.on{border-color:var(--red);color:var(--red)}
+.df{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:10px}
+.df input{font:inherit;border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.tot{display:flex;justify-content:space-between;font-family:var(--disp);font-size:22px}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+.wa{background:#e9f7ef;border:1px solid #bfe3cc;border-radius:16px;padding:14px;font-size:14px;white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--fg);color:#fff;border-radius:999px;padding:10px 20px;font-weight:600;transition:.25s;z-index:60}
+.toast.on{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="demo">Demo · propuesta de web con pedidos online para Los Jarabos</div>
+<header><div class="in">
+  <a class="logo" href="#">LOS <span>JARABOS</span></a>
+  <button class="cartbtn" onclick="openCart()">🛒 Mi pedido <b id="cnt">0</b></button>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <h1>Pizzas y burgers <span>de Añover</span></h1>
+    <div class="pills"><span class="pill">★ 4,7 · 83 opiniones</span><span class="pill">Hamburguesas en pan de mollete</span><span class="pill">Recogida y domicilio</span></div>
+    <p>Pide desde el móvil en un minuto y recógelo recién hecho en la Plaza Colón, o te lo llevamos a casa.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-y" href="#carta">Ver la carta y pedir</a><a class="btn btn-w" href="tel:+34605288867">📞 605 28 88 67</a></div>
+  </div>
+  <div class="pizza" aria-hidden="true">
+    <i style="left:28%;top:24%"></i><i style="left:56%;top:20%"></i><i style="left:62%;top:50%"></i><i style="left:30%;top:56%"></i><i style="left:45%;top:38%"></i>
+    <i class="o" style="left:42%;top:22%"></i><i class="o" style="left:24%;top:42%"></i><i class="o" style="left:70%;top:36%"></i><i class="o" style="left:50%;top:66%"></i>
+    <i class="b" style="left:38%;top:48%"></i><i class="b" style="left:58%;top:34%"></i><i class="b" style="left:46%;top:58%"></i>
+  </div>
+</div></div>
+
+<section id="carta"><div class="wrap">
+  <h2>La carta</h2><p class="sub">Toca <b>+</b> para añadir a tu pedido.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Carta de ejemplo para la demo: en la web real van vuestros platos, precios y fotos.</p>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap">
+  <div class="why">
+    <div><b>Sin comisiones</b><span>El pedido te llega directo. Nada del 30 % que se quedan las apps de reparto.</span></div>
+    <div><b>Sin esperas al teléfono</b><span>El cliente elige, paga al recoger y tú solo cocinas.</span></div>
+    <div><b>Tus clientes, tuyos</b><span>Puedes avisarles de ofertas y novedades por WhatsApp.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Lo que dicen</h2><p class="sub">★ 4,7 en Google con 83 opiniones</p>
+  <div class="reviews" style="margin-top:28px">
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Pizzas y hamburguesas en pan de mollete recomendables porque están riquísimas."</blockquote><div class="who">Opinión en Google</div></div>
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Buena carta, variada y a buenos precios."</blockquote><div class="who">Opinión en Google</div></div>
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"La pizza mediterránea buenísima, con muchos ingredientes. ¡Repetiremos!"</blockquote><div class="who">Gemma</div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:10px"><div class="wrap info">
+  <div style="display:grid;gap:14px;align-content:start">
+    <h2>Dónde estamos</h2>
+    <p class="sub" style="font-size:18px;color:var(--fg)"><b>Plaza Colón, 13</b><br>45250 Añover de Tajo (Toledo)</p>
+    <p class="sub">Consulta el horario y los días de reparto llamando al 605 28 88 67.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-r" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Pizzer%C3%ADa-burguer+Los+Jarabos+A%C3%B1over+de+Tajo">Cómo llegar</a><a class="btn btn-y" href="tel:+34605288867">Llamar</a></div>
+  </div>
+  <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Pizzer%C3%ADa-burguer%20Los%20Jarabos%2C%20Plaza%20Col%C3%B3n%2013%2C%20A%C3%B1over%20de%20Tajo&z=16&output=embed"></iframe>
+</div></section>
+
+<footer><div class="wrap"><div><b style="color:#fff">Los Jarabos</b> · Pizzería-burguer · Plaza Colón, 13 · Añover de Tajo</div><div>Web de demostración</div></div></footer>
+
+<div class="shade" id="shade" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer" aria-label="Tu pedido">
+  <div class="dh"><h3>Tu pedido</h3><button class="x" onclick="closeCart()" aria-label="Cerrar">✕</button></div>
+  <div class="db" id="lines"></div>
+  <div class="df" id="foot"></div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+// Carta de ejemplo (sustituir por la real)
+const M=[
+ {c:"Pizzas",e:"🍕",n:"Mediterránea",d:"Tomate, mozzarella, atún, cebolla, aceitunas y pimiento",p:11.5,b:"Favorita"},
+ {c:"Pizzas",e:"🍕",n:"Barbacoa",d:"Salsa barbacoa, mozzarella, carne picada, bacon y cebolla",p:11.5},
+ {c:"Pizzas",e:"🍕",n:"Cuatro quesos",d:"Mozzarella, gorgonzola, emmental y parmesano",p:11},
+ {c:"Pizzas",e:"🍕",n:"Jamón y queso",d:"Tomate, mozzarella, jamón york y orégano",p:9.5},
+ {c:"Pizzas",e:"🍕",n:"Carbonara",d:"Nata, mozzarella, bacon, champiñón y cebolla",p:11},
+ {c:"Burgers",e:"🍔",n:"Jarabo",d:"Pan de mollete, ternera, queso, bacon, cebolla y salsa de la casa",p:9,b:"De la casa"},
+ {c:"Burgers",e:"🍔",n:"Clásica",d:"Pan de mollete, ternera, lechuga, tomate y queso",p:7.5},
+ {c:"Burgers",e:"🍔",n:"Pollo crujiente",d:"Pan de mollete, pollo empanado, lechuga y mayonesa",p:7.5},
+ {c:"Burgers",e:"🍔",n:"Doble",d:"Pan de mollete, doble ternera, doble queso y cebolla caramelizada",p:10.5},
+ {c:"Para picar",e:"🍟",n:"Patatas fritas",d:"Ración grande",p:3.5},
+ {c:"Para picar",e:"🍗",n:"Alitas de pollo",d:"8 unidades con salsa barbacoa",p:6.5},
+ {c:"Para picar",e:"🧀",n:"Fingers de queso",d:"6 unidades",p:5},
+ {c:"Bebidas",e:"🥤",n:"Refresco",d:"Lata 33 cl",p:1.8},
+ {c:"Bebidas",e:"🍺",n:"Cerveza",d:"Lata 33 cl",p:2},
+ {c:"Bebidas",e:"💧",n:"Agua",d:"50 cl",p:1.2}];
+const CATS=[...new Set(M.map(m=>m.c))];let cat=CATS[0];
+const cart={};let mode="recoger";
+const eur=n=>n.toFixed(2).replace(".",",")+" €";
+const $=id=>document.getElementById(id);
+function drawMenu(){
+  $("tabs").innerHTML=CATS.map(c=>`<button class="tab ${c===cat?"on":""}" onclick="cat='${c}';drawMenu()">${c}</button>`).join("");
+  $("grid").innerHTML=M.map((m,i)=>m.c!==cat?"":`<div class="item">${m.b?`<span class="badge">${m.b}</span>`:""}<div class="em">${m.e}</div><h3>${m.n}</h3><p>${m.d}</p><div class="foot"><span class="price">${eur(m.p)}</span><button class="add" aria-label="Añadir ${m.n}" onclick="add(${i})">+</button></div></div>`).join("");
+}
+function add(i){cart[i]=(cart[i]||0)+1;toast(`${M[i].n} añadida`);drawCart()}
+function chg(i,d){cart[i]=(cart[i]||0)+d;if(cart[i]<=0)delete cart[i];drawCart()}
+function total(){return Object.entries(cart).reduce((s,[i,q])=>s+M[i].p*q,0)+(mode==="domicilio"?2:0)}
+function drawCart(){
+  const ids=Object.keys(cart);$("cnt").textContent=ids.reduce((s,i)=>s+cart[i],0);
+  if(!ids.length){$("lines").innerHTML='<div class="empty">🍕<br>Tu pedido está vacío.<br>Añade algo de la carta.</div>';$("foot").innerHTML="";return}
+  $("lines").innerHTML=ids.map(i=>`<div class="line"><b>${M[i].n}</b><span>${eur(M[i].p*cart[i])}</span><div class="qty"><button onclick="chg(${i},-1)">−</button>${cart[i]}<button onclick="chg(${i},1)">+</button></div></div>`).join("")+
+   `<div class="mode"><button class="${mode==="recoger"?"on":""}" onclick="mode='recoger';drawCart()">🏃 Recoger</button><button class="${mode==="domicilio"?"on":""}" onclick="mode='domicilio';drawCart()">🛵 A domicilio (+2 €)</button></div>`;
+  $("foot").innerHTML=`${mode==="domicilio"?'<input id="dir" placeholder="Dirección de entrega">':""}<input id="nom" placeholder="Tu nombre"><input id="tel" type="tel" placeholder="Tu móvil"><div class="tot"><span>Total</span><span>${eur(total())}</span></div><button class="btn btn-r" onclick="send()">Hacer pedido</button>`;
+}
+function send(){
+  const nom=$("nom").value.trim(),tel=$("tel").value.trim(),dir=$("dir")?$("dir").value.trim():"";
+  if(!nom||!tel||(mode==="domicilio"&&!dir)){alert("Rellena tus datos");return}
+  const txt=`🍕 NUEVO PEDIDO\n${Object.keys(cart).map(i=>`${cart[i]} × ${M[i].n}`).join("\n")}\n\n${mode==="domicilio"?"🛵 A domicilio: "+dir:"🏃 Para recoger"}\nTotal: ${eur(total())}\n${nom} · ${tel}`;
+  $("lines").innerHTML=`<div style="text-align:center;display:grid;gap:10px"><div style="font-size:48px">✅</div><h3 style="font-family:var(--disp);font-size:26px">¡Pedido enviado!</h3><p style="margin:0;color:var(--muted)">Te avisamos por WhatsApp cuando esté listo (unos 20–30 min).</p></div><p style="margin:10px 0 0;font-size:13px;color:var(--muted)">Así le llega el pedido al restaurante por WhatsApp:</p><div class="wa">${txt.replace(/</g,"&lt;")}</div>`;
+  $("foot").innerHTML=`<button class="btn btn-y" onclick="newOrder()">Hacer otro pedido</button>`;
+  for(const k in cart)delete cart[k];$("cnt").textContent=0;
+}
+function newOrder(){drawCart();closeCart()}
+function openCart(){$("shade").classList.add("on");$("drawer").classList.add("on")}
+function closeCart(){$("shade").classList.remove("on");$("drawer").classList.remove("on")}
+let tt;function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),1400)}
+drawMenu();drawCart();
+</script>
+</body>
+</html>

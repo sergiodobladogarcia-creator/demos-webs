@@ -1,0 +1,30 @@
+# Demos de webs para negocios de la Sagra
+
+Páginas de ejemplo para enseñar en persona desde el móvil. Cada negocio tiene una sola página (`<carpeta>/index.html`) que no necesita nada más para funcionar: ni base de datos ni servidor.
+
+**Ver en el móvil:** https://sergiodobladogarcia-creator.github.io/demos-webs/
+
+| Carpeta | Negocio | Sector | Qué enseña |
+|---|---|---|---|
+| `pachas-peluqueros/` | Pachas Peluqueros · Numancia de la Sagra | Peluquería | Web + reserva de cita con profesional |
+| `vanesa-cuesta/` | Centro de Estética Vanesa Cuesta · Casarrubuelos | Estética | Web + reserva de tratamientos |
+| `guau-petes/` | Guau Petes · Mocejón | Peluquería canina | Web + cita según el tamaño del perro |
+| `talleres-cipauto/` | Talleres Cipauto · Añover de Tajo | Taller mecánico | Web + cita previa + "¿cómo va mi coche?" (prueba con la matrícula 1234 ABC) |
+| `los-jarabos/` | Los Jarabos · Añover de Tajo | Pizzería | Web + pedidos online sin comisiones |
+| `churreria-al-amanecer/` | Churrería Al Amanecer · Añover de Tajo | Churrería | Web + encargos para recoger |
+
+## Qué es real y qué es de ejemplo
+- **Real** (de Google Maps, 2/12/2026): nombre, dirección, teléfono, horario, nota y número de opiniones, frases de sus opiniones y los nombres que salen en ellas (Aracelys y Óscar en Pachas, Lorena en Guau Petes, Vanesa e Isabel en Vanesa Cuesta, César en Cipauto).
+- **De ejemplo:** servicios, duraciones, carta, precios y los huecos ocupados de las reservas. Los Jarabos no tiene horario en Google.
+- **No hay fotos reales.** Cuando un negocio contrate, se ponen sus fotos.
+- Las reservas, citas, encargos y pedidos se pueden probar enteros, pero no se envían a nadie.
+- Todas llevan `noindex` para que Google no las muestre como si fueran la web oficial del negocio.
+
+## Verlas en el ordenador
+Desde el Escritorio: `python -m http.server 5177 --directory demos-webs` y abre http://localhost:5177
+
+## Añadir una demo nueva
+1. Copia la carpeta del negocio más parecido y cambia el nombre de la carpeta.
+2. Cambia los textos, el horario (objeto `H` del script) y los servicios.
+3. Añade su tarjeta en `index.html`.
+4. `git add <carpeta> index.html` → `git commit` → `git push`. En uno o dos minutos ya se ve en el enlace.

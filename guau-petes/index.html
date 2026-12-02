@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Guau Petes · Peluquería canina en Mocejón</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fdf8f3;--fg:#2b2a33;--muted:#6f6b78;--mint:#7fd1b9;--mint2:#e3f6f0;--coral:#ff7a6b;--coral2:#ffe4df;--sun:#ffd166;--line:#efe6dc;--card:#fff;--disp:"Fredoka",system-ui,sans-serif;--sans:"Nunito",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}
+a{color:inherit}
+.demo{background:var(--fg);color:var(--sun);text-align:center;font-size:13px;font-weight:700;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:rgba(253,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px}
+.logo{font-family:var(--disp);font-weight:700;font-size:24px;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--coral)}
+header nav{display:flex;gap:22px;font-weight:600;font-size:15px;color:var(--muted)}header nav a{text-decoration:none}
+@media(max-width:720px){header nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font:700 16px var(--sans);cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-c{background:var(--coral);color:#fff;box-shadow:0 6px 0 #e05a4b}
+.btn-o{background:#fff;color:var(--fg);border:2px solid var(--fg)}
+.hero{max-width:1120px;margin:auto;padding:60px 20px 80px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:36px}}
+h1,h2,h3{font-family:var(--disp);margin:0;line-height:1.05}
+h1{font-size:clamp(44px,7vw,80px);font-weight:700}
+h1 .hl{background:linear-gradient(transparent 60%,var(--sun) 60%)}
+.hero p{font-size:19px;color:var(--muted);max-width:520px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 26px}
+.tag{background:var(--mint2);color:#1d7a60;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+.blob{aspect-ratio:1;max-width:440px;width:100%;justify-self:center;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;background:var(--mint);display:grid;place-items:center;position:relative;animation:morph 9s ease-in-out infinite}
+@keyframes morph{50%{border-radius:58% 42% 55% 45%/42% 58% 42% 58%}}
+.blob .dog{font-size:clamp(130px,20vw,200px);filter:drop-shadow(0 14px 18px rgba(0,0,0,.18))}
+.blob .bub{position:absolute;background:#fff;border-radius:18px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.bub.a{top:8%;left:-4%}.bub.b{bottom:10%;right:-4%}
+.stars{color:#f4a51c;letter-spacing:1px}
+section{padding:80px 20px}.wrap{max-width:1120px;margin:auto}
+.head{text-align:center;max-width:640px;margin:0 auto 40px;display:grid;gap:10px}
+h2{font-size:clamp(34px,5vw,52px)}
+.lead{color:var(--muted);margin:0}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.svc{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:24px;display:grid;gap:8px;align-content:start}
+.svc .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:28px;background:var(--coral2)}
+.svc:nth-child(2n) .ic{background:var(--mint2)}.svc:nth-child(3n) .ic{background:#fff3d1}
+.svc h3{font-size:22px}.svc p{margin:0;color:var(--muted);font-size:15px}
+.lorena{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;background:var(--fg);color:#fff;border-radius:36px;padding:44px}
+@media(max-width:820px){.lorena{grid-template-columns:1fr;padding:30px}}
+.lorena .av{aspect-ratio:1;border-radius:50%;background:var(--coral);display:grid;place-items:center;font:700 110px var(--disp);max-width:260px;width:100%;justify-self:center}
+.lorena p{color:#d9d6e0;font-size:18px}
+.lorena .kick{color:var(--sun);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.rv{background:#fff;border:2px solid var(--line);border-radius:26px;padding:24px;display:grid;gap:10px}
+.rv blockquote{margin:0;font-size:18px;font-weight:600;line-height:1.45}
+.rv .who{color:var(--muted);font-size:14px}
+/* reserva */
+.book{background:#fff;border:2px solid var(--line);border-radius:32px;padding:28px;display:grid;gap:22px;max-width:860px;margin:auto}
+.q h3{font-size:20px;margin-bottom:10px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button{border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:10px 16px;font:700 15px var(--sans);cursor:pointer;color:var(--fg)}
+.ch button small{display:block;font-weight:600;color:var(--muted);font-size:12.5px}
+.ch button.on{border-color:var(--coral);background:var(--coral2)}
+.ch button:disabled{opacity:.35;cursor:not-allowed}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+input{font:inherit;border:2px solid var(--line);border-radius:14px;padding:12px 14px;width:100%;background:var(--bg)}
+input:focus{outline:none;border-color:var(--mint)}
+.done{display:none;text-align:center;gap:10px}.done.show{display:grid}
+.done .big{font-size:64px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:2px dotted var(--line);font-weight:600}
+.hours .today{color:var(--coral)}
+iframe{border:0;width:100%;height:100%;min-height:320px;border-radius:28px}
+footer{padding:36px 20px;text-align:center;color:var(--muted);font-size:14px}
+.float{position:fixed;right:16px;bottom:16px;z-index:30}
+@media(min-width:900px){.float{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">🐾 Demo · propuesta de web con citas para Guau Petes</div>
+<header><div class="in">
+  <a class="logo" href="#">Guau<span>Petes</span> 🐾</a>
+  <nav><a href="#servicios">Servicios</a><a href="#lorena">Lorena</a><a href="#opiniones">Opiniones</a><a href="#donde">Dónde estamos</a></nav>
+  <a class="btn btn-c" href="#cita" style="padding:10px 18px;box-shadow:0 4px 0 #e05a4b">Pedir cita</a>
+</div></header>
+
+<div class="hero">
+  <div>
+    <h1>Sale guapo, <span class="hl">relajado</span> y feliz</h1>
+    <div class="tags"><span class="tag"><span class="stars">★</span> 4,9 · 50 opiniones</span><span class="tag">Peluquería canina en Mocejón</span></div>
+    <p>Baño, corte y mimos con toda la paciencia del mundo. Aquí cada peludo tiene su ratito, sin prisas y con cariño.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="btn btn-c" href="#cita">Reservar cita</a><a class="btn btn-o" href="tel:+34634741830">634 74 18 30</a></div>
+  </div>
+  <div class="blob"><span class="dog">🐶</span><span class="bub a">🛁 Baño y corte</span><span class="bub b">💛 Con paciencia y cariño</span></div>
+</div>
+
+<section id="servicios" style="background:#fff"><div class="wrap">
+  <div class="head"><h2>¿Qué le hacemos hoy?</h2><p class="lead">Para perros de todos los tamaños. El precio depende de la raza y del estado del pelo.</p></div>
+  <div class="svcs" id="svcs"></div>
+</div></section>
+
+<section id="lorena"><div class="wrap lorena">
+  <div class="av">L</div>
+  <div style="display:grid;gap:14px">
+    <div class="kick">Quién los cuida</div>
+    <h2>Hola, soy Lorena</h2>
+    <p>"Solo los trato con el amor que merecen. Cada uno con la paciencia y el cariño necesario." Desde el cachorro inquieto en su primer corte hasta el que no se deja secar: todos salen guapos y tranquilos.</p>
+  </div>
+</div></section>
+
+<section id="opiniones" style="padding-top:20px"><div class="wrap">
+  <div class="head"><h2>Lo que dicen sus familias</h2><p class="lead"><span class="stars">★★★★★</span> 4,9 en Google · 50 opiniones</p></div>
+  <div class="reviews">
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Lorena es superamorosa con mis mascotas. Tiene una paciencia increíble."</blockquote><div class="who">Gabriel, con Tokyo 🐕</div></div>
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Primer corte de lanas a Bowie, perro de aguas. No ha podido estar en mejores manos."</blockquote><div class="who">Lola, con Bowie 🐩</div></div>
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"En cuanto la ven, ya mueven el rabito. Saben que van a salir guapos y relajados."</blockquote><div class="who">Nadia 🐾</div></div>
+  </div>
+</div></section>
+
+<section id="cita" style="background:var(--mint2)"><div class="wrap">
+  <div class="head"><h2>Reserva su cita</h2><p class="lead">En 1 minuto, sin llamadas. Te mandamos un recordatorio el día antes.</p></div>
+  <div class="book" id="book">
+    <div class="q"><h3>1. ¿Cómo es tu perro?</h3><div class="ch" id="qSize"></div></div>
+    <div class="q"><h3>2. ¿Qué necesita?</h3><div class="ch" id="qSvc"></div></div>
+    <div class="q"><h3>3. ¿Qué día?</h3><div class="ch" id="qDay"></div></div>
+    <div class="q"><h3>4. ¿A qué hora lo traes?</h3><div class="ch" id="qHour"><span class="lead">Elige primero un día.</span></div></div>
+    <div class="row"><input id="dog" placeholder="Nombre del perro"><input id="tel" type="tel" placeholder="Tu móvil"></div>
+    <button class="btn btn-c" id="go" style="justify-self:start">Confirmar cita</button>
+  </div>
+  <div class="book done" id="done"><div class="big">🐶✨</div><h2 style="font-size:34px">¡Cita reservada!</h2><p class="lead" id="doneTxt"></p><button class="btn btn-o" style="justify-self:center" onclick="location.reload()">Reservar otra</button></div>
+</div></section>
+
+<section id="donde"><div class="wrap info">
+  <div style="display:grid;gap:12px;align-content:start"><h2>Dónde estamos</h2><p class="lead" style="font-size:18px;color:var(--fg)"><b>C. Gascón y Marín, 3A</b><br>45270 Mocejón (Toledo)</p><div class="hours" id="hours"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><a class="btn btn-c" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Guau+Petes+Perruqueria+Canina+Mocej%C3%B3n">Cómo llegar</a><a class="btn btn-o" href="tel:+34634741830">Llamar</a></div></div>
+  <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=C.%20Gasc%C3%B3n%20y%20Mar%C3%ADn%203A%2C%20Mocej%C3%B3n&z=16&output=embed"></iframe>
+</div></section>
+<footer>Guau Petes · Peluquería canina · Mocejón · Web de demostración</footer>
+<a class="btn btn-c float" href="#cita">🐾 Pedir cita</a>
+
+<script>
+const SV=[{e:"🛁",n:"Baño completo",d:"Champú adecuado a su piel, secado y cepillado.",m:60},{e:"✂️",n:"Baño y corte",d:"El corte que mejor le va a su raza y a vuestro día a día.",m:90},{e:"🐩",n:"Corte de lanas",d:"Para perros de agua y razas de pelo rizado.",m:120},{e:"🪮",n:"Deslanado",d:"Fuera el pelo muerto en épocas de muda.",m:90},{e:"🐾",n:"Uñas y oídos",d:"Corte de uñas y limpieza de oídos.",m:20},{e:"🍼",n:"Primer baño de cachorro",d:"Para que se acostumbre poco a poco y sin sustos.",m:45}];
+const SIZES=[["Pequeño","hasta 10 kg"],["Mediano","10–25 kg"],["Grande","más de 25 kg"]];
+const H={0:[],1:[["10:00","14:00"],["17:00","20:00"]],2:[["10:00","14:00"],["17:00","20:00"]],3:[["10:00","14:00"],["17:00","20:00"]],4:[["10:00","14:00"],["17:00","20:00"]],5:[["10:00","20:00"]],6:[["10:00","14:00"]]};
+const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],DS=["dom","lun","mar","mié","jue","vie","sáb"];
+const $=id=>document.getElementById(id);
+$("svcs").innerHTML=SV.map(s=>`<div class="svc"><div class="ic">${s.e}</div><h3>${s.n}</h3><p>${s.d}</p></div>`).join("");
+const hoy=new Date().getDay();
+$("hours").innerHTML=[1,2,3,4,5,6,0].map(d=>`<div class="${d===hoy?"today":""}"><span>${DN[d]}</span><span>${H[d].length?H[d].map(r=>r.join("–")).join(" · "):"Cerrado"}</span></div>`).join("");
+const st={size:null,svc:null,day:null,hour:null};
+function chips(el,items,cur,cb){el.innerHTML="";items.forEach((h,i)=>{const b=document.createElement("button");b.innerHTML=h;b.className=cur===i?"on":"";b.onclick=()=>cb(i);el.appendChild(b)})}
+function draw(){
+  chips($("qSize"),SIZES.map(s=>`${s[0]}<small>${s[1]}</small>`),st.size,i=>{st.size=i;draw()});
+  chips($("qSvc"),SV.map(s=>`${s.e} ${s.n}`),st.svc,i=>{st.svc=i;st.hour=null;draw()});
+  const dEl=$("qDay");dEl.innerHTML="";
+  for(let k=0;k<12;k++){const dt=new Date();dt.setDate(dt.getDate()+k);const b=document.createElement("button");b.innerHTML=`${DS[dt.getDay()]}<small>${dt.getDate()}/${dt.getMonth()+1}</small>`;b.className=st.day&&st.day.toDateString()===dt.toDateString()?"on":"";b.disabled=!H[dt.getDay()].length;b.onclick=()=>{st.day=dt;st.hour=null;draw()};dEl.appendChild(b)}
+  const hEl=$("qHour");
+  if(!st.day){hEl.innerHTML='<span class="lead">Elige primero un día.</span>';return}
+  hEl.innerHTML="";const now=new Date();
+  H[st.day.getDay()].forEach(([a,b])=>{const t=s=>{const[h,m]=s.split(":").map(Number);return h*60+m};for(let m=t(a);m+30<=t(b);m+=30){
+    const s=`${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`;const bt=document.createElement("button");bt.textContent=s;bt.className=st.hour===s?"on":"";
+    bt.disabled=(st.day.toDateString()===now.toDateString()&&m<=now.getHours()*60+now.getMinutes())||((m/30+st.day.getDate())%4===0);
+    bt.onclick=()=>{st.hour=s;draw()};hEl.appendChild(bt)}});
+}
+$("go").onclick=()=>{
+  if(st.size===null||st.svc===null||!st.day||!st.hour){alert("Completa los 4 pasos");return}
+  if(!$("dog").value.trim()||!$("tel").value.trim()){alert("Pon el nombre de tu perro y tu móvil");return}
+  const f=st.day.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"});
+  $("doneTxt").textContent=`¡Te esperamos con ${$("dog").value} el ${f} a las ${st.hour} para ${SV[st.svc].n.toLowerCase()}! Te mandaremos un recordatorio por WhatsApp el día antes.`;
+  $("book").style.display="none";$("done").classList.add("show");
+};
+draw();
+</script>
+</body>
+</html>

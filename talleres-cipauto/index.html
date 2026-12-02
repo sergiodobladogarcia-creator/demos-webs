@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Talleres Cipauto · Mecánica, chapa y pintura en Añover de Tajo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0f1720;--bg2:#16212d;--card:#1b2836;--fg:#eef2f6;--muted:#9fb0c0;--y:#ffc21a;--line:#263749;--ok:#3ccf8e;--disp:"Barlow Condensed",Impact,sans-serif;--sans:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}
+a{color:inherit}
+.demo{background:var(--y);color:#111;text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:rgba(15,23,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .in{max-width:1140px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.logo{font-family:var(--disp);font-weight:800;font-size:28px;text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--y)}
+header nav{display:flex;gap:24px;color:var(--muted);font-weight:500}header nav a{text-decoration:none}
+@media(max-width:760px){header nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:8px;padding:13px 22px;font:700 17px var(--disp);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-y{background:var(--y);color:#111}
+.btn-o{border:2px solid var(--line);background:transparent;color:var(--fg)}
+.hero{position:relative;overflow:hidden;padding:80px 20px 90px;background:
+ repeating-linear-gradient(-45deg,transparent 0 40px,rgba(255,194,26,.035) 40px 80px),
+ radial-gradient(70% 70% at 85% 30%,#1f3550,transparent 70%)}
+.hero .in{max-width:1140px;margin:auto;display:grid;gap:22px;max-width:1140px}
+h1,h2,h3{font-family:var(--disp);margin:0;line-height:.98;text-transform:uppercase}
+h1{font-size:clamp(52px,9vw,110px);font-weight:800}
+h1 span{color:var(--y)}
+.hero p{max-width:600px;font-size:19px;color:var(--muted);margin:0}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--bg2);border-radius:6px;padding:7px 12px;font-weight:600;font-size:14px}
+.stars{color:var(--y)}
+.hazard{height:10px;background:repeating-linear-gradient(-45deg,var(--y) 0 16px,#111 16px 32px)}
+section{padding:80px 20px}.wrap{max-width:1140px;margin:auto}
+.head{display:grid;gap:10px;margin-bottom:36px;max-width:640px}
+.kick{color:var(--y);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+h2{font-size:clamp(38px,6vw,64px)}
+.lead{color:var(--muted);margin:0}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.svc{background:var(--card);padding:26px;display:grid;gap:8px;align-content:start}
+.svc .n{font-family:var(--disp);color:var(--y);font-size:15px;letter-spacing:.1em}
+.svc h3{font-size:28px}.svc p{margin:0;color:var(--muted);font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;gap:14px;align-content:start}
+.box h3{font-size:34px}
+label{display:grid;gap:6px;font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+input,select,textarea{font:500 16px var(--sans);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--y)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+.plate{font:700 26px var(--disp);letter-spacing:.12em;text-transform:uppercase;background:#fff;color:#111;border:3px solid #111;border-left:22px solid #1f4fb8;border-radius:8px;padding:8px 14px}
+.track{display:grid;gap:0;margin-top:6px}
+.stp{display:grid;grid-template-columns:34px 1fr;gap:12px;padding-bottom:18px;position:relative}
+.stp::before{content:"";position:absolute;left:16px;top:30px;bottom:0;width:2px;background:var(--line)}
+.stp:last-child::before{display:none}
+.dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700;background:var(--bg)}
+.stp.done .dot{background:var(--ok);border-color:var(--ok);color:#06281a}
+.stp.now .dot{background:var(--y);border-color:var(--y);color:#111;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,194,26,.18)}}
+.stp b{display:block}.stp small{color:var(--muted)}
+.photos{display:flex;gap:8px;margin-top:6px}
+.photos span{width:70px;height:52px;border-radius:6px;background:linear-gradient(135deg,#2b4157,#1b2836);display:grid;place-items:center;font-size:20px}
+.ok{display:none;text-align:center;gap:10px}.ok.show{display:grid}
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:10px}
+.rv blockquote{margin:0;font-size:18px;font-weight:500}
+.rv .who{color:var(--muted);font-size:14px}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+.hours .today{color:var(--y);font-weight:600}
+iframe{border:0;width:100%;height:100%;min-height:320px;border-radius:16px;filter:grayscale(.4) invert(.9) hue-rotate(180deg)}
+footer{border-top:1px solid var(--line);padding:30px 20px;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="demo">Demo · propuesta de web con cita previa para Talleres Cipauto</div>
+<header><div class="in">
+  <a class="logo" href="#">CIP<span>AUTO</span></a>
+  <nav><a href="#servicios">Servicios</a><a href="#estado">Estado de tu coche</a><a href="#opiniones">Opiniones</a><a href="#donde">Horario</a></nav>
+  <a class="btn btn-y" href="#cita" style="padding:10px 16px">Pedir cita</a>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div class="kick">Taller en Añover de Tajo</div>
+  <h1>Mecánica,<br><span>chapa y pintura</span></h1>
+  <p>Profesionales y cercanos. Te explicamos qué tiene tu coche, te mandamos fotos del trabajo y te avisamos cuando está listo.</p>
+  <div class="chips"><span class="chip"><span class="stars">★</span> 4,6 · 64 opiniones</span><span class="chip">Lunes a viernes de 7:00 a 15:00</span><span class="chip">Tr.ª el Desvío, 30</span></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-y" href="#cita">Pedir cita online</a><a class="btn btn-o" href="tel:+34925555190">925 55 51 90</a></div>
+</div></div>
+<div class="hazard"></div>
+
+<section id="servicios"><div class="wrap">
+  <div class="head"><div class="kick">Qué hacemos</div><h2>Servicios</h2></div>
+  <div class="svcs">
+    <div class="svc"><span class="n">01</span><h3>Mecánica general</h3><p>Averías, embrague, distribución, suspensión y lo que haga falta.</p></div>
+    <div class="svc"><span class="n">02</span><h3>Chapa</h3><p>Golpes, abolladuras y reparación de carrocería.</p></div>
+    <div class="svc"><span class="n">03</span><h3>Pintura</h3><p>Pintura de piezas y del coche entero, igualando el color.</p></div>
+    <div class="svc"><span class="n">04</span><h3>Revisión y aceite</h3><p>Mantenimiento periódico, filtros y niveles.</p></div>
+    <div class="svc"><span class="n">05</span><h3>Frenos</h3><p>Pastillas, discos y líquido de frenos.</p></div>
+    <div class="svc"><span class="n">06</span><h3>Pre-ITV</h3><p>Lo revisamos antes para que pase a la primera.</p></div>
+  </div>
+</div></section>
+
+<section id="cita" style="background:var(--bg2)"><div class="wrap two">
+  <div class="box" id="citaBox">
+    <div class="kick">Sin llamadas</div><h3>Pide cita</h3>
+    <label>Matrícula<input id="mat" class="plate" maxlength="8" placeholder="1234 ABC"></label>
+    <div class="row"><label>Marca y modelo<input id="mod" placeholder="Seat León"></label>
+      <label>Servicio<select id="svc"><option>Revisión y aceite</option><option>Mecánica / avería</option><option>Chapa y pintura</option><option>Frenos</option><option>Pre-ITV</option><option>Presupuesto</option></select></label></div>
+    <div class="row"><label>Día<select id="dia"></select></label><label>Hora de entrega<select id="hora"><option>07:30</option><option>08:00</option><option>08:30</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option></select></label></div>
+    <label>¿Qué le pasa?<textarea id="desc" rows="2" placeholder="Hace un ruido al frenar…"></textarea></label>
+    <div class="row"><label>Nombre<input id="nom"></label><label>Móvil<input id="tel" type="tel"></label></div>
+    <button class="btn btn-y" id="go" style="justify-self:start">Reservar cita</button>
+  </div>
+  <div class="box ok" id="ok"><div style="font-size:54px">🔧</div><h3>Cita reservada</h3><p class="lead" id="okTxt"></p><button class="btn btn-o" style="justify-self:center" onclick="location.reload()">Pedir otra</button></div>
+
+  <div class="box" id="estado">
+    <div class="kick">Sin tener que llamar</div><h3>¿Cómo va mi coche?</h3>
+    <p class="lead">Mete tu matrícula y mira en qué punto está. Prueba con <b style="color:var(--fg)">1234 ABC</b>.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><input id="q" class="plate" maxlength="8" placeholder="1234 ABC" style="flex:1;min-width:180px"><button class="btn btn-y" id="buscar">Ver</button></div>
+    <div id="res"></div>
+  </div>
+</div></section>
+
+<section id="opiniones"><div class="wrap">
+  <div class="head"><div class="kick">4,6 ★ en Google · 64 opiniones</div><h2>Lo que dicen</h2></div>
+  <div class="reviews">
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Súper profesionales y cercanos, tanto en la pintura como en la mecánica. 100 % recomendable."</blockquote><div class="who">Azahara</div></div>
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Mandan fotos de sus servicios y te explican todo. César el pintor, trabajos de 10."</blockquote><div class="who">César</div></div>
+    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Muy profesionales y buen trato."</blockquote><div class="who">Opinión en Google</div></div>
+  </div>
+</div></section>
+
+<section id="donde" style="background:var(--bg2)"><div class="wrap two">
+  <div style="display:grid;gap:12px;align-content:start"><div class="kick">Dónde estamos</div><h2>Tr.ª el Desvío, 30</h2><p class="lead">45250 Añover de Tajo (Toledo)</p><div class="hours" id="hours"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><a class="btn btn-y" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Talleres+Cipauto+A%C3%B1over+de+Tajo">Cómo llegar</a><a class="btn btn-o" href="tel:+34925555190">Llamar</a></div></div>
+  <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Talleres%20Cipauto%2C%20A%C3%B1over%20de%20Tajo&z=16&output=embed"></iframe>
+</div></section>
+<footer>Talleres Cipauto S.L. · Tr.ª el Desvío, 30 · Añover de Tajo · Web de demostración</footer>
+
+<script>
+const H={0:[],1:[["07:00","15:00"]],2:[["07:00","15:00"]],3:[["07:00","15:00"]],4:[["07:00","15:00"]],5:[["07:00","15:00"]],6:[]};
+const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const $=id=>document.getElementById(id);const hoy=new Date().getDay();
+$("hours").innerHTML=[1,2,3,4,5,6,0].map(d=>`<div class="${d===hoy?"today":""}"><span>${DN[d]}</span><span>${H[d].length?H[d].map(r=>r.join("–")).join(" · "):"Cerrado"}</span></div>`).join("");
+for(let k=1;k<15;k++){const dt=new Date();dt.setDate(dt.getDate()+k);if(!H[dt.getDay()].length)continue;const o=document.createElement("option");o.textContent=dt.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"short"});$("dia").appendChild(o)}
+$("go").onclick=()=>{
+  if(!$("mat").value.trim()||!$("nom").value.trim()||!$("tel").value.trim()){alert("Pon la matrícula, tu nombre y tu móvil");return}
+  $("okTxt").textContent=`${$("nom").value}, te esperamos el ${$("dia").value} a las ${$("hora").value} con el ${$("mod").value||"coche"} (${$("mat").value.toUpperCase()}) para ${$("svc").value.toLowerCase()}. Te avisaremos por WhatsApp de cada paso y cuando esté listo.`;
+  $("citaBox").style.display="none";$("ok").classList.add("show");
+};
+const STEPS=[["Recibido en el taller","Hoy, 7:42"],["Diagnóstico hecho","Te hemos mandado el presupuesto por WhatsApp"],["En reparación","Cambio de pastillas y discos delanteros"],["Listo para recoger","Te avisamos al momento"]];
+$("buscar").onclick=()=>{
+  const v=$("q").value.replace(/\s/g,"").toUpperCase();
+  if(!v){return}
+  if(v!=="1234ABC"){$("res").innerHTML=`<p class="lead" style="margin-top:12px">No hay ningún coche con la matrícula ${v} en el taller. En la demo prueba con 1234 ABC.</p>`;return}
+  const now=2;
+  $("res").innerHTML=`<div class="track" style="margin-top:14px">${STEPS.map((s,i)=>`<div class="stp ${i<now?"done":i===now?"now":""}"><div class="dot">${i<now?"✓":i+1}</div><div><b>${s[0]}</b><small>${s[1]}</small>${i===1?'<div class="photos"><span>📷</span><span>📷</span><span>📷</span></div>':""}</div></div>`).join("")}</div><p class="lead" style="font-size:14px">Seat León · Hora estimada: hoy a las 13:30</p>`;
+};
+</script>
+</body>
+</html>
