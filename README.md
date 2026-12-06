@@ -12,6 +12,9 @@ Páginas de ejemplo para enseñar en persona desde el móvil. Cada negocio tiene
 | `talleres-cipauto/` | Talleres Cipauto · Añover de Tajo | Taller mecánico | Web + cita previa + "¿cómo va mi coche?" (prueba con la matrícula 1234 ABC) |
 | `los-jarabos/` | Los Jarabos · Añover de Tajo | Pizzería | Web + pedidos online sin comisiones |
 | `churreria-al-amanecer/` | Churrería Al Amanecer · Añover de Tajo | Churrería | Web + encargos para recoger |
+| `clinica-dental-sixto/` | Clínica Dental Sixto · Añover de Tajo | Dentista | Web + solicitud de cita (mañana o tarde) + urgencias |
+| `judo-anover/` | Club Deportivo Judo Añover | Club deportivo | Web + grupos por edad + inscripción a clase de prueba |
+| `gastropub-dinos/` | Gastropub Dino's · Añover de Tajo | Bar | Web nueva (hoy tiene una Webnode gratuita) + pedidos para recoger con su carta y precios reales |
 
 ## Qué es real y qué es de ejemplo
 - **Real** (de Google Maps, 2/12/2026): nombre, dirección, teléfono, horario, nota y número de opiniones, frases de sus opiniones y los nombres que salen en ellas (Aracelys y Óscar en Pachas, Lorena en Guau Petes, Vanesa e Isabel en Vanesa Cuesta, César en Cipauto).
