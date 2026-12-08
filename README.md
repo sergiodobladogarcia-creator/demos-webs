@@ -15,6 +15,9 @@ Páginas de ejemplo para enseñar en persona desde el móvil. Cada negocio tiene
 | `clinica-dental-sixto/` | Clínica Dental Sixto · Añover de Tajo | Dentista | Web + solicitud de cita (mañana o tarde) + urgencias |
 | `judo-anover/` | Club Deportivo Judo Añover | Club deportivo | Web + grupos por edad + inscripción a clase de prueba |
 | `gastropub-dinos/` | Gastropub Dino's · Añover de Tajo | Bar | Web nueva (hoy tiene una Webnode gratuita) + pedidos para recoger con su carta y precios reales |
+| `peluqueria-maiden/` | Peluquería Barbería Maiden · Alameda de la Sagra | Peluquería | Web + reserva de cita con Lorena (8/12/2026) |
+| `estetica-amparo-pantoja/` | Estética Amparo Rodríguez · Pantoja | Estética | Web + reserva de láser, cera y faciales (horario de ejemplo) |
+| `talleres-royfer/` | Talleres Royfer · Añover de Tajo | Taller mecánico | Web + cita previa + "¿cómo va mi coche?" (1234 ABC; horario de ejemplo) |
 
 ## Qué es real y qué es de ejemplo
 - **Real** (de Google Maps, 2/12/2026): nombre, dirección, teléfono, horario, nota y número de opiniones, frases de sus opiniones y los nombres que salen en ellas (Aracelys y Óscar en Pachas, Lorena en Guau Petes, Vanesa e Isabel en Vanesa Cuesta, César en Cipauto).
