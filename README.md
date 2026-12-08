@@ -18,6 +18,9 @@ Páginas de ejemplo para enseñar en persona desde el móvil. Cada negocio tiene
 | `peluqueria-maiden/` | Peluquería Barbería Maiden · Alameda de la Sagra | Peluquería | Web + reserva de cita con Lorena (8/12/2026) |
 | `estetica-amparo-pantoja/` | Estética Amparo Rodríguez · Pantoja | Estética | Web + reserva de láser, cera y faciales (horario de ejemplo) |
 | `talleres-royfer/` | Talleres Royfer · Añover de Tajo | Taller mecánico | Web + cita previa + "¿cómo va mi coche?" (1234 ABC; horario de ejemplo) |
+| `tg-barbers/` | Tg Barber's · Pantoja | Barbería | Web + cita con Adri (horario de ejemplo; no tiene teléfono en Google) |
+| `peluqueria-pinardo/` | Peluquería de Caballeros Pinardo · Mocejón | Barbería | Web + huecos libres por la tarde (horario real) |
+| `we-hair-salon/` | WE Hair Salon & Barber Shop · Mocejón | Peluquería | Web + reserva de cita con Sandra (horario de ejemplo) |
 
 ## Qué es real y qué es de ejemplo
 - **Real** (de Google Maps, 2/12/2026): nombre, dirección, teléfono, horario, nota y número de opiniones, frases de sus opiniones y los nombres que salen en ellas (Aracelys y Óscar en Pachas, Lorena en Guau Petes, Vanesa e Isabel en Vanesa Cuesta, César en Cipauto).
