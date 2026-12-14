@@ -2,171 +2,249 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#16110e">
 <title>Gastropub Dino's · Añover de Tajo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Instrument+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap">
 <style>
-:root{--bg:#12140f;--bg2:#1a1d16;--card:#20241b;--fg:#f3efe2;--muted:#a9a58f;--amber:#ffb627;--lime:#9bd14b;--line:#2e3326;--disp:"Bebas Neue",Impact,sans-serif;--sans:"Inter",system-ui,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans)}
-a{color:inherit}
-.demo{background:var(--amber);color:#1a1200;text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
-header{position:sticky;top:0;z-index:20;background:rgba(18,20,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .in{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px}
-.logo{font-family:var(--disp);font-size:32px;letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1}
-.logo span{color:var(--amber);text-shadow:0 0 18px rgba(255,182,39,.55)}
-.cartbtn{background:var(--amber);color:#1a1200;border:0;border-radius:999px;padding:10px 16px;font:700 15px var(--sans);cursor:pointer;display:flex;gap:8px;align-items:center;white-space:nowrap}
-.cartbtn b{background:#1a1200;color:var(--amber);border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
-.hero{padding:70px 20px 80px;text-align:center;background:radial-gradient(60% 60% at 50% 0%,rgba(255,182,39,.18),transparent 70%)}
-.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(64px,13vw,150px);line-height:.9;margin:0;letter-spacing:.02em}
-.hero h1 span{color:var(--amber);text-shadow:0 0 30px rgba(255,182,39,.5)}
-.hero p{color:var(--muted);font-size:19px;max-width:560px;margin:18px auto 0}
-.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:22px 0}
-.pill{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 26px;font:700 16px var(--sans);cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-a{background:var(--amber);color:#1a1200}
-.btn-o{border:1px solid var(--fg);color:var(--fg);background:transparent}
-.open{display:inline-flex;gap:8px;align-items:center;font-weight:600;margin-top:18px}
-.open i{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
-.open.off i{background:#e5484d;box-shadow:0 0 10px #e5484d}
-section{padding:70px 20px}.wrap{max-width:1180px;margin:auto}
-h2{font-family:var(--disp);font-weight:400;font-size:clamp(46px,7vw,76px);margin:0;line-height:1;letter-spacing:.02em}
-.sub{color:var(--muted);margin:8px 0 0}
-.tabs{display:flex;gap:8px;overflow-x:auto;margin:26px 0;position:sticky;top:62px;background:var(--bg);padding:10px 0;z-index:10;scrollbar-width:none}
-.tab{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:9px 16px;font:600 14px var(--sans);cursor:pointer;color:var(--fg);white-space:nowrap}
-.tab.on{background:var(--amber);color:#1a1200;border-color:var(--amber)}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
-.item{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.item b{font-weight:600}
-.item small{display:block;color:var(--muted);font-size:13px}
-.price{font-family:var(--disp);font-size:24px;color:var(--amber);white-space:nowrap}
-.add{width:38px;height:38px;border-radius:50%;border:0;background:var(--amber);color:#1a1200;font-size:22px;cursor:pointer;line-height:1}
-.note{color:var(--muted);font-size:13.5px;margin-top:16px}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.feat div{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:6px}
-.feat b{font-family:var(--disp);font-size:28px;font-weight:400;color:var(--amber);letter-spacing:.03em}
-.feat span{color:var(--muted);font-size:14.5px}
-.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:26px}
-.rv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:8px}
-.rv blockquote{margin:0;font-size:18px;font-weight:600}
-.stars{color:var(--amber);letter-spacing:1px}
-.who{color:var(--muted);font-size:13.5px}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-@media(max-width:820px){.info{grid-template-columns:1fr}}
-.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
-.hours .today{color:var(--amber);font-weight:700}
-iframe{border:0;width:100%;min-height:320px;height:100%;border-radius:16px;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
-footer{border-top:1px solid var(--line);padding:30px 20px;color:var(--muted);font-size:14px;text-align:center}
-.shade{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:.2s;z-index:40}
-.shade.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--bg2);z-index:50;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column;border-left:1px solid var(--line)}
-.drawer.on{transform:none}
-.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
-.dh h3{font-family:var(--disp);font-weight:400;font-size:32px;margin:0}
-.x{border:0;background:var(--card);color:var(--fg);width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
-.db{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:12px;align-content:start}
-.line{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;font-weight:700}
-.df{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:10px}
-.df input,.df select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:var(--bg);color:var(--fg)}
-.tot{display:flex;justify-content:space-between;font-family:var(--disp);font-size:30px}
-.empty{color:var(--muted);text-align:center;padding:40px 0}
-.wa{background:#0f2a1a;border:1px solid #1f5a36;border-radius:14px;padding:14px;font-size:14px;white-space:pre-wrap;font-family:ui-monospace,Consolas,monospace;color:#c8f0d5}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--amber);color:#1a1200;border-radius:999px;padding:10px 20px;font-weight:700;transition:.25s;z-index:60}
-.toast.on{transform:translate(-50%,0)}
+:root{
+  --fondo:#f6efe3;--papel:#fffaf1;--acento:#e8a317;--acento-osc:#8a5a00;--sobre-acento:#1a1410;--oro:#f2b630;--oro-cl:#f6d68a;
+  --tinta:#1f1915;--gris:#6d6258;--linea:#e4d8c4;--oscuro:#16110e;--cab-fondo:rgba(246,239,227,.94);
+  --h2:#1f1915;--kick:#b07a00;--marca-color:#1f1915;
+  --titulo:"Alfa Slab One",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;--mono:"Courier Prime","Courier New",monospace;
+}
+</style>
+<link rel="stylesheet" href="base.css">
+<style>
+.logo-d{width:46px;height:46px;border-radius:50%;background:var(--oscuro);color:var(--oro);display:grid;place-items:center;font:22px/1 var(--titulo);border:2px solid var(--acento);flex:none}
+.hero h1{letter-spacing:.5px}
+.casa,.donde{background:var(--oscuro);background-image:radial-gradient(circle at 15% 10%,rgba(232,163,23,.14),transparent 45%),radial-gradient(circle at 90% 90%,rgba(232,163,23,.08),transparent 40%)}
+.neon{display:inline-block;font:15px/1 var(--titulo);color:var(--oro);border:2px solid var(--oro);border-radius:10px;padding:8px 12px;text-shadow:0 0 10px rgba(242,182,48,.7);box-shadow:0 0 14px rgba(242,182,48,.35),inset 0 0 10px rgba(242,182,48,.2);width:max-content;letter-spacing:1px}
+.seccion>h3{color:var(--tinta)}
+.grupo-cab h4{color:var(--acento-osc)}
+.caja{background:var(--oscuro);color:#f1e8dc;border:2px solid var(--acento)}
+.caja h2{color:#fff}
+.caja .kick{color:var(--oro);opacity:1}
+.caja .b.ac{color:var(--sobre-acento)}
 </style>
 </head>
 <body>
-<div class="demo">Demo · propuesta de web nueva con pedidos online para Gastropub Dino's</div>
-<header><div class="in">
-  <a class="logo" href="#">DINO'<span>S</span></a>
-  <button class="cartbtn" onclick="openCart()">🛍️ Mi pedido <b id="cnt">0</b></button>
-</div></header>
+<div class="demo">Demo · propuesta de web para Gastropub Dino's · Añover de Tajo</div>
 
-<div class="hero">
-  <h1>Gastropub<br><span>Dino's</span></h1>
-  <p>Hamburguesas caseras, bocadillos, raciones y tortitas para el postre. Cena bien, a buen precio, en Añover.</p>
-  <div class="pills"><span class="pill">★ 4,6 · 135 opiniones</span><span class="pill">1–20 € por persona</span><span class="pill">Para llevar</span></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><a class="btn btn-a" href="#carta">Ver la carta y pedir</a><a class="btn btn-o" href="tel:+34925506769">925 50 67 69</a></div>
-  <div class="open" id="open"><i></i><span id="openTxt"></span></div>
+<header class="cab">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><span class="logo-d">D</span><div><b>Dino's</b><small>Gastropub · Añover</small></div></a>
+    <nav class="top"><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#opiniones">Opiniones</a><a href="#grupos">Grupos</a><a href="#donde">Dónde estamos</a></nav>
+    <a class="btn-tel" href="tel:+34925506769" aria-label="Llamar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <img src="img/hamburguesa.jpg" alt="Hamburguesa especial con patatas de Dino's">
+  <div class="wrap">
+    <span class="neon">GASTROPUB DINO'S</span>
+    <h1>Hamburguesas caseras <em>para el finde</em></h1>
+    <p>Hamburguesas, bocadillos, raciones y tortitas recién hechos, a buen precio. En la calle Doctor Gómez Ortega de Añover de Tajo.</p>
+    <div class="estado" id="estadoHero"><i></i><span></span></div>
+    <div class="acciones"><a class="b ac" href="#carta">Ver la carta</a><a class="b borde" href="tel:+34925506769">Llamar</a></div>
+  </div>
+</section>
+
+<section class="casa" id="casa">
+  <div class="wrap">
+    <div>
+      <div class="kick">La casa</div>
+      <h2>Se cena bien <span>y se paga poco</span></h2>
+      <p>Viernes, sábados y domingos por la noche. Hamburguesas de buey, pollo o tortilla, bocadillos y pulgas, tablas de patatas para compartir, dürüms, ensaladas y, para terminar, tortitas o crepes con nata.</p>
+      <p>Y si llegas pronto, una caña, un vino o un refresco en la barra antes de cenar.</p>
+      <ul class="iconos">
+        <li><b>🍔</b>Todo con patatas fritas</li>
+        <li><b>🥡</b>Para llevar y recoger</li>
+        <li><b>🍽️</b>Servicio en mesa sin recargo</li>
+      </ul>
+      <p class="cita-casa">«Si tienes que esperar un poco, ten paciencia: lo hacemos todo en el momento, para que llegue a casa o a la mesa recién hecho.»</p>
+    </div>
+    <div class="polas">
+      <div class="pola p1"><img src="img/local.jpg" alt="Comedor de Dino's"><span>El comedor</span></div>
+      <div class="pola p2"><img src="img/tortitas.jpg" alt="Tortitas con chocolate"><span>Tortitas con sirope</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="carta" id="carta">
+  <div class="wrap">
+    <div class="intro">
+      <div class="kick">Toda la carta, con sus precios</div>
+      <h2>La carta</h2>
+      <p>Ve apuntando con <span class="mas-inline">+</span> lo que te apetezca. Se queda en tu nota, y desde ahí lo mandas por WhatsApp o llamas para pedirlo.</p>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="menu"></div>
+    <p class="iva">Precios con IVA incluido. Para llevar, suplemento de 0,50 € por pedido. Si tienes alguna alergia o intolerancia, pregunta antes de pedir.</p>
+  </div>
+</section>
+
+<section class="fotos">
+  <div class="wrap">
+    <div class="kick">Recién salido de la cocina</div>
+    <h2>Así llega a la mesa</h2>
+    <div class="tira">
+      <figure><img loading="lazy" src="img/hamburguesa.jpg" alt=""><figcaption>Hamburguesa especial con patatas</figcaption></figure>
+      <figure><img loading="lazy" src="img/hamburguesas-mesa.jpg" alt=""><figcaption>Hamburguesas para la mesa</figcaption></figure>
+      <figure><img loading="lazy" src="img/jamon-patatas.jpg" alt=""><figcaption>Jamón con patatas y una cerveza</figcaption></figure>
+      <figure><img loading="lazy" src="img/tapas.jpg" alt=""><figcaption>Aros de cebolla y rollitos para picar</figcaption></figure>
+      <figure><img loading="lazy" src="img/tortitas.jpg" alt=""><figcaption>Tortitas con sirope de chocolate</figcaption></figure>
+      <figure><img loading="lazy" src="img/batidos.jpg" alt=""><figcaption>Batidos con nata</figcaption></figure>
+      <figure><img loading="lazy" src="img/barra.jpg" alt=""><figcaption>La barra, para la caña de antes</figcaption></figure>
+      <figure><img loading="lazy" src="img/copa.jpg" alt=""><figcaption>Y la copa de después</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="opis" id="opiniones">
+  <div class="wrap">
+    <div class="kick">Lo que cuentan en Google</div>
+    <h2>Opiniones</h2>
+    <div class="nota-g5"><b>4,6</b><div><div class="estrellas">★★★★★</div><span>135 opiniones en Google (diciembre de 2026)</span></div></div>
+    <div class="citas">
+      <blockquote><p>«Unas hamburguesas muy muy buenas, caseras, con un sabor especial. Lo que más sorprende es el precio.»</p><cite>Lucía R. · Google</cite></blockquote>
+      <blockquote><p>«Lugar perfecto para cenar bien a muy buen precio, con buena calidad.»</p><cite>Marisa V. · Google</cite></blockquote>
+      <blockquote><p>«Muy buen trato, ambiente informal y muy buena calidad en la comida.»</p><cite>Opinión en Google</cite></blockquote>
+    </div>
+    <div class="acciones" style="margin-top:18px"><a class="b claro" style="border:1px solid var(--linea)" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Gastropub+Dino%E2%80%99s/@39.9879059,-3.7651971,17z/data=!4m6!3m5!1s0xd41ff38c734fc0f:0x91f53b53666647c9!8m2!3d39.9879059!4d-3.7651971">Leerlas en Google</a></div>
+  </div>
+</section>
+
+<section class="extra" id="grupos">
+  <div class="wrap">
+    <div class="caja">
+      <div>
+        <div class="kick">Cumpleaños, peñas y cenas de grupo</div>
+        <h2>¿Venís muchos?</h2>
+        <p>Dinos qué día y cuántos sois y te preparamos el mensaje para que nos guardemos sitio.</p>
+      </div>
+      <div class="form">
+        <label>¿Qué celebráis?<select id="fTipo"><option>Cumpleaños</option><option>Cena de amigos</option><option>Cena de peña</option><option>Cena de Navidad</option><option>Otra cosa</option></select></label>
+        <label>¿Qué día?<input type="date" id="fDia"></label>
+        <label>¿Cuántos sois?<input type="number" id="fPax" min="2" max="60" value="10" inputmode="numeric"></label>
+      </div>
+      <div class="resumen" id="fRes"></div>
+      <div class="acciones"><button class="b ac" type="button" id="fBtn">Preparar mensaje</button><a class="b borde" href="tel:+34925506769">Llamar al 925 50 67 69</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="donde" id="donde">
+  <div class="wrap">
+    <div>
+      <div class="kick">Dónde estamos</div>
+      <h2>En pleno centro de Añover</h2>
+      <p class="dir">C/ Doctor Gómez Ortega, 12<br>45250 Añover de Tajo (Toledo)</p>
+      <a class="telgrande" href="tel:+34925506769"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Para pedir o reservar · también 691 275 968</small><b>925 50 67 69</b></span></a>
+      <div class="acciones" style="margin-bottom:22px">
+        <a class="b claro" href="tel:+34925506769">Llamar</a>
+        <a class="b wa" target="_blank" rel="noopener" href="https://wa.me/34691275968">WhatsApp</a>
+        <a class="b borde" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=39.9879059,-3.7651971">Cómo llegar</a>
+      </div>
+      <div class="horario">
+        <h3>Horario</h3>
+        <div class="ahora" id="ahora"></div>
+        <div id="dias"></div>
+      </div>
+    </div>
+    <div class="mapa"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=39.9879059,-3.7651971&z=17&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>Gastropub Dino's · C/ Doctor Gómez Ortega, 12 · Añover de Tajo · <a href="tel:+34925506769">925 50 67 69</a> · <a href="tel:+34691275968">691 275 968</a><br>Web de demostración. Fotos, carta y horario sacados de su Google y su web actual (diciembre de 2026).</footer>
+
+<nav class="barra" aria-label="Accesos rápidos">
+  <a href="#carta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 9h7M8 13h7"/></svg>Carta</a>
+  <button type="button" id="abrirNota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Nota<span class="cuenta" id="cuenta">0</span></button>
+  <a href="tel:+34925506769"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
+  <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=39.9879059,-3.7651971"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Llegar</a>
+</nav>
+
+<div class="velo" id="velo"></div>
+<div class="panel" id="panel" role="dialog" aria-label="Tu nota para pedir">
+  <div class="panel-cab"><span>🧾 Tu nota para pedir</span><button type="button" id="cerrarNota" aria-label="Cerrar">×</button></div>
+  <div class="panel-cuerpo">
+    <div class="ticket">
+      <div class="t-cab"><b>GASTROPUB DINO'S</b><br>C/ Dr. Gómez Ortega, 12 · Añover<br>Tel. 925 50 67 69 · 691 275 968<br><small id="tFecha"></small></div>
+      <div class="t-modo" id="tModo"></div>
+      <div id="tLineas"></div>
+      <label for="tNotas">Notas para la cocina</label>
+      <textarea id="tNotas" placeholder="Sin cebolla, la salsa aparte, recojo a las 21:30…"></textarea>
+      <p class="t-aviso">Esto no es un pedido: es tu nota. Mándala por WhatsApp o llama al bar. ¡Gracias!</p>
+    </div>
+  </div>
+  <div class="panel-pie">
+    <button class="b wa" type="button" id="whats">Enviar por WhatsApp</button>
+    <a class="b claro" href="tel:+34925506769">📞 Llamar al 925 50 67 69</a>
+    <button class="b borde" type="button" id="copiar">Copiar nota</button>
+    <button class="b borde" type="button" id="vaciar">Vaciar</button>
+  </div>
 </div>
 
-<section id="carta" style="padding-top:20px"><div class="wrap">
-  <h2>La carta</h2><p class="sub">Todo con patatas fritas (salvo pizzas y ensaladas). Para llevar, +0,50 € por pedido.</p>
-  <div class="tabs" id="tabs"></div>
-  <div class="list" id="list"></div>
-  <p class="note">Carta y precios copiados de vuestra web actual. Los cambiáis vosotros cuando queráis.</p>
-</div></section>
-
-<section style="padding-top:10px"><div class="wrap feat">
-  <div><b>Pide desde el sofá</b><span>El cliente elige, dice a qué hora pasa y te llega el pedido entero por WhatsApp.</span></div>
-  <div><b>0 % de comisión</b><span>Nada de Glovo ni Just Eat. Cada euro es para el bar.</span></div>
-  <div><b>Abierto o cerrado</b><span>La web muestra tu horario y avisa sola de si estáis abiertos ahora.</span></div>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Lo que dicen</h2><p class="sub">★ 4,6 en Google · 135 opiniones</p>
-  <div class="reviews">
-    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Unas hamburguesas muy, muy buenas, caseras, con un sabor especial. Y el precio, muy económico."</blockquote><div class="who">Lucía</div></div>
-    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Trato agradable y cordial, la camarera súper simpática y buena cocina."</blockquote><div class="who">Opinión en Google</div></div>
-    <div class="rv"><div class="stars">★★★★★</div><blockquote>"Lugar perfecto para cenar bien a muy buen precio, con buena calidad."</blockquote><div class="who">Marisa</div></div>
-  </div>
-</div></section>
-
-<section style="padding-top:10px"><div class="wrap info">
-  <div style="display:grid;gap:12px;align-content:start"><h2>Dónde estamos</h2><p class="sub" style="font-size:18px;color:var(--fg)"><b>C. Doctor Gómez Ortega, 12</b><br>45250 Añover de Tajo (Toledo)</p><div class="hours" id="hours"></div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><a class="btn btn-a" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Gastropub+Dino%27s+A%C3%B1over+de+Tajo">Cómo llegar</a><a class="btn btn-o" href="tel:+34691275968">691 27 59 68</a></div></div>
-  <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Gastropub%20Dino%E2%80%99s%2C%20A%C3%B1over%20de%20Tajo&z=16&output=embed"></iframe>
-</div></section>
-<footer>Gastropub Dino's · C. Doctor Gómez Ortega, 12 · Añover de Tajo · Web de demostración</footer>
-
-<div class="shade" id="shade" onclick="closeCart()"></div>
-<aside class="drawer" id="drawer" aria-label="Tu pedido">
-  <div class="dh"><h3>Tu pedido</h3><button class="x" onclick="closeCart()" aria-label="Cerrar">✕</button></div>
-  <div class="db" id="lines"></div>
-  <div class="df" id="foot"></div>
-</aside>
+<div class="visor" id="visor"><button type="button" id="cerrarVisor">Cerrar ×</button><img id="visorImg" alt="Carta en papel"></div>
 <div class="toast" id="toast"></div>
+
 <script>
-// Carta real de gastropub-dinos.webnode.es (selección)
-const M=[
- ["Hamburguesas","Hamburguesa normal",7],["Hamburguesas","Hamburguesa especial",7.5],["Hamburguesas","Hamburguesa especial con beicon",8],["Hamburguesas","Hamburguesa doble especial",8.5],["Hamburguesas","Hamburguesa de buey (130 g)",9],["Hamburguesas","Hamburguesa de pollo especial",7.5],["Hamburguesas","Hamburguesa vegana",7],
- ["Bocadillos","Bocadillo de lomo (tomate, queso o pimiento)",7.5],["Bocadillos","Bocadillo de lomo, jamón y pimientos",8],["Bocadillos","Bocadillo de calamares",8.5],["Bocadillos","Bocadillo de pollo especial con beicon",8.5],["Bocadillos","Pulga de lomo",5],["Bocadillos","Sándwich cubano",5],["Bocadillos","Sándwich mixto",4],
- ["Raciones","Patatas cheese bacon",9],["Raciones","Croquetas (12 uds.)",9],["Raciones","Alitas (12 uds.)",14],["Raciones","Calamares (12 uds.)",14],["Raciones","Ración variada",16],["Raciones","Sartén de huevos rotos con jamón",9],["Raciones","Salchipapas",5],
- ["Perritos y pizzas","Perrito especial con beicon",5],["Perritos y pizzas","Pizza de jamón y queso",4.5],["Perritos y pizzas","Pizza cuatro quesos",4.5],
- ["Ensaladas y dürüms","Ensalada de pollo",8],["Ensaladas y dürüms","Ensalada de rulo de cabra",8],["Ensaladas y dürüms","Dürüm de ternera",7],["Ensaladas y dürüms","Dürüm mixto",7],
- ["Postres","Tortitas con nata y sirope (2)",4.5],["Postres","Tortitas con nata, sirope y helado (2)",6.5],["Postres","Crepes de Nutella (2)",5],["Postres","Brownie con nueces, nata y helado",6],["Postres","Batido natural",4]
-].map(([c,n,p])=>({c,n,p}));
-const CATS=[...new Set(M.map(m=>m.c))];let cat=CATS[0];const cart={};
-const H={0:[["19:00","01:00"]],1:[],2:[],3:[],4:[],5:[["19:00","02:00"]],6:[["19:00","02:00"]]};
-const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
-const eur=n=>n.toFixed(2).replace(".",",")+" €";const $=id=>document.getElementById(id);
-const hoy=new Date().getDay();
-$("hours").innerHTML=[1,2,3,4,5,6,0].map(d=>`<div class="${d===hoy?"today":""}"><span>${DN[d]}</span><span>${H[d].length?H[d].map(r=>r.join("–")).join(" · "):"Cerrado"}</span></div>`).join("");
-(function(){const n=new Date(),m=n.getHours()*60+n.getMinutes(),d=n.getDay(),y=(d+6)%7;let o=false;
- if(H[d].length&&m>=19*60)o=true; if(H[y].length&&m<+H[y][0][1].slice(0,2)*60)o=true;
- $("openTxt").textContent=o?"Abierto ahora":"Cerrado ahora · abrimos viernes, sábado y domingo a las 19:00";if(!o)$("open").classList.add("off")})();
-function drawMenu(){$("tabs").innerHTML=CATS.map(c=>`<button class="tab ${c===cat?"on":""}" onclick="cat='${c}';drawMenu()">${c}</button>`).join("");
- $("list").innerHTML=M.map((m,i)=>m.c!==cat?"":`<div class="item"><b>${m.n}</b><span class="price">${eur(m.p)}</span><button class="add" aria-label="Añadir ${m.n}" onclick="add(${i})">+</button></div>`).join("")}
-function add(i){cart[i]=(cart[i]||0)+1;toast("Añadido");drawCart()}
-function chg(i,d){cart[i]+=d;if(cart[i]<=0)delete cart[i];drawCart()}
-const total=()=>Object.entries(cart).reduce((s,[i,q])=>s+M[i].p*q,0)+.5;
-function drawCart(){const ids=Object.keys(cart);$("cnt").textContent=ids.reduce((s,i)=>s+cart[i],0);
- if(!ids.length){$("lines").innerHTML='<div class="empty">🍔<br>Tu pedido está vacío.</div>';$("foot").innerHTML="";return}
- $("lines").innerHTML=ids.map(i=>`<div class="line"><b>${M[i].n}</b><span>${eur(M[i].p*cart[i])}</span><div class="qty"><button onclick="chg(${i},-1)">−</button>${cart[i]}<button onclick="chg(${i},1)">+</button></div></div>`).join("")+`<div class="line"><span style="color:var(--muted)">Suplemento para llevar</span><span>0,50 €</span></div>`;
- $("foot").innerHTML=`<select id="hora">${["20:00","20:30","21:00","21:30","22:00","22:30","23:00"].map(h=>`<option>Recoger a las ${h}</option>`).join("")}</select><input id="nom" placeholder="Tu nombre"><input id="tel" type="tel" placeholder="Tu móvil"><div class="tot"><span>Total</span><span>${eur(total())}</span></div><button class="btn btn-a" onclick="send()">Hacer pedido</button>`}
-function send(){const nom=$("nom").value.trim(),tel=$("tel").value.trim();if(!nom||!tel){alert("Pon tu nombre y tu móvil");return}
- const txt=`🍔 NUEVO PEDIDO · DINO'S\n${Object.keys(cart).map(i=>`${cart[i]} × ${M[i].n}`).join("\n")}\n\n🕘 ${$("hora").value}\nTotal: ${eur(total())}\n${nom} · ${tel}`;
- $("lines").innerHTML=`<div style="text-align:center;display:grid;gap:8px"><div style="font-size:48px">✅</div><h3 style="font-family:var(--disp);font-weight:400;font-size:34px;margin:0">¡Pedido enviado!</h3><p style="margin:0;color:var(--muted)">Te avisamos por WhatsApp cuando esté listo.</p></div><p style="margin:10px 0 0;font-size:13px;color:var(--muted)">Así le llega al bar por WhatsApp:</p><div class="wa">${txt.replace(/</g,"&lt;")}</div>`;
- $("foot").innerHTML=`<button class="btn btn-a" onclick="drawCart();closeCart()">Hacer otro pedido</button>`;for(const k in cart)delete cart[k];$("cnt").textContent=0}
-function openCart(){$("shade").classList.add("on");$("drawer").classList.add("on")}
-function closeCart(){$("shade").classList.remove("on");$("drawer").classList.remove("on")}
-let tt;function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),1200)}
-drawMenu();drawCart();
+/* Carta real de su web (gastropub-dinos.webnode.es) y horario de Google, diciembre de 2026.
+   Platos: [nombre, descripción, precio] o [nombre, descripción, [precio1, precio2]] con las variantes del grupo en v */
+const CFG={
+ clave:"dinos",nombre:"Dino's",whats:"34691275968",
+ modos:[{m:"Para tomar aquí"},{m:"Para llevar",fijo:0.5,txt:"Suplemento para llevar"}],
+ H:{0:[19,25],1:null,2:null,3:null,4:null,5:[19,26],6:[19,26]},
+ carta:[
+ {id:"hamburguesas",t:"Hamburguesas",sub:"Todas con patatas fritas.",g:[
+  {t:"De ternera",img:"hamburguesa.jpg",p:[["Normal","",7.0],["Especial","",7.5],["Especial con beicon","",8.0],["Doble","",8.0],["Doble especial","",8.5],["Doble especial con beicon","",9.0],["De buey","130 gramos",9.0]]},
+  {t:"De pollo",p:[["De pollo","",7.0],["De pollo especial","",7.5],["De pollo especial con beicon","",8.0]]},
+  {t:"De tortilla y vegana",p:[["De tortilla","",7.0],["De tortilla especial","",7.5],["De tortilla especial con beicon","",8.0],["Vegana","",7.0]]}
+ ]},
+ {id:"sandwiches",t:"Sándwiches",sub:"Todos con patatas fritas.",g:[
+  {t:"Sándwiches de la casa",p:[["Mixto","",4.0],["Mixto vegetal","",7.5],["Vegetal","",7.0],["Vegetal con salmón","",7.5],["Cubano","",5.0],["De pollo","",7.0],["De pollo especial","",7.5],["De pollo especial con bacon","",8.0],["Suplemento de huevo frito","",1.0]]}
+ ]},
+ {id:"bocadillos",t:"Bocadillos y pulgas",sub:"Todos con patatas fritas. La pulga es el tamaño pequeño.",g:[
+  {t:"Bocadillo o pulga",v:["Bocadillo","Pulga"],p:[
+   ["Lomo","Con tomate, queso o pimiento",[7.5,5.0]],["Lomo, jamón y pimientos","",[8.0,5.5]],["Beicon","Con tomate, queso o pimiento",[7.5,5.0]],["Bacon, jamón y pimientos","",[8.0,5.5]],["Jamón","Con tomate o queso",[7.5,5.0]],["Salmón","Con crema de queso o roquefort",[8.5,6.0]],["Vegetal","",[7.5,5.0]],["Vegetal con salmón","",[8.0,5.5]],["Mixto vegetal","",[8.0,5.5]],["Tortilla francesa","Con tomate o queso",[7.5,5.0]],["Tortilla francesa especial","",[8.0,5.5]],["Atún","",[7.5,5.0]],["Pollo","",[7.5,5.0]],["Pollo especial","",[8.0,5.5]],["Pollo especial con beicon","",[8.5,6.0]],["Hamburguesa","",[7.5,5.0]],["Hamburguesa especial","",[8.0,5.5]],["Hamburguesa especial con beicon","",[8.5,6.0]],["Calamares","",[8.5,6.0]]]}
+ ]},
+ {id:"raciones",t:"Raciones y tablas",sub:"Para compartir en la mesa.",g:[
+  {t:"Raciones",img:"tapas.jpg",v:["Ración","Media"],p:[["Patatas","",[4.0,2.5]],["Patatas cheese bacon","",[9.0,5.0]],["Patatas deluxe","",[4.0,2.5]],["Croquetas","12 unidades",[9.0,5.0]],["Alitas","12 unidades",[14.0,7.5]],["Aros de cebolla","12 unidades",[7.0,4.0]],["Nuggets","12 unidades",[7.0,4.0]],["Mini empanadillas","12 unidades",[7.0,4.0]],["Aros de queso","10 unidades",[7.0,4.0]],["Calamares","12 unidades",[14.0,7.5]]]},
+  {t:"Para el centro",img:"jamon-patatas.jpg",p:[["Ración variada","Un poco de todo, 3 unidades de cada",16.0],["Sartén de huevos rotos con jamón","",9.0],["Salchipapas","",5.0],["Suplemento de patatas en media ración","",0.5]]},
+  {t:"Tablas con patatas",p:[["Tabla de patatas o deluxe","",5.0],["Con croquetas","6 unidades",9.0],["Con alitas","6 unidades",14.0],["Con aros de cebolla","6 unidades",7.0],["Con nuggets","6 unidades",7.0],["Con mini empanadillas","6 unidades",7.0],["Con aros de queso","5 unidades",7.0],["Tabla variada con patatas","Un poco de todo, 2 unidades de cada",16.0]]}
+ ]},
+ {id:"perritos",t:"Perritos y pizzas",sub:"Los perritos, con patatas.",g:[
+  {t:"Perritos",p:[["Perrito","",4.0],["Perrito especial","",4.5],["Perrito especial con beicon","",5.0]]},
+  {t:"Pizzas",p:[["Pizza de jamón y queso","",4.5],["Pizza de cuatro quesos","",4.5],["Ingrediente extra","",0.5],["Suplemento de salsa","Barbacoa, alioli, brava o blanca",0.5]]}
+ ]},
+ {id:"ensaladas",t:"Ensaladas y dürüms",sub:"Los dürüms, con patatas.",g:[
+  {t:"Ensaladas",p:[["Ensalada de pollo","Pollo, lechuga, queso, york, huevo cocido y salsa rosa, César o vinagreta",8.0],["Ensalada de rulo de cabra","Lechuga, tomate, queso de cabra, frutos secos y vinagreta de Módena",8.0]]},
+  {t:"Dürüms",p:[["Dürüm de ternera","",7.0],["Dürüm de pollo","",7.0],["Dürüm mixto","",7.0]]}
+ ]},
+ {id:"postres",t:"Postres",sub:"Para terminar la noche.",g:[
+  {t:"Tortitas y crepes",img:"tortitas.jpg",v:["2 uds.","1 ud."],p:[["Tortitas con nata y sirope","Sirope a elegir",[4.5,2.5]],["Tortitas con nata, sirope y helado","Sirope y helado a elegir",[6.5,4.5]],["Crepes de Nutella con nata y sirope","",[5.0,3.0]],["Crepes de Nutella con nata, sirope y helado","",[7.0,5.0]]]},
+  {t:"Y además",img:"batidos.jpg",p:[["Brownie de chocolate","Con nueces, nata y helado",6.0],["Batido natural","",4.0]]}
+ ]}
+ ]
+};
+</script>
+<script src="app.js"></script>
+<script>
+/* grupos */
+const man=new Date();man.setDate(man.getDate()+((5-man.getDay()+7)%7||7));
+const fd=document.getElementById("fDia");fd.value=man.toISOString().slice(0,10);fd.min=new Date().toISOString().slice(0,10);
+document.getElementById("fBtn").onclick=()=>{
+  const f=new Date(fd.value+"T12:00"),dia=isNaN(f)?"(elige el día)":f.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"});
+  const ab=!isNaN(f)&&[0,5,6].includes(f.getDay());
+  const txt=`Hola, queríamos reservar en Dino's.\n${document.getElementById("fTipo").value}\n${dia}\n${document.getElementById("fPax").value} personas`;
+  const r=document.getElementById("fRes");r.style.display="block";
+  r.innerHTML="";r.textContent=txt+(ab?"":"\n\nOjo: de lunes a jueves el bar está cerrado. Pregunta si lo pueden abrir para vosotros.");
+  const a=document.createElement("a");a.className="b wa";a.style.marginTop="12px";a.target="_blank";a.rel="noopener";a.textContent="Enviar por WhatsApp";a.href="https://wa.me/34691275968?text="+encodeURIComponent(txt);
+  r.appendChild(document.createElement("br"));r.appendChild(a);
+};
 </script>
 </body>
 </html>
