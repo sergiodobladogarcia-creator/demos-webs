@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#c4161c">
+<title>Los Chinos · Bar Cafetería · Alameda de la Sagra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Instrument+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap">
+<style>
+:root{
+  --crema:#fbf5e6;--papel:#fffaf0;--rojo:#c4161c;--rojo-osc:#8f0f14;--oro:#c79a3e;--oro-cl:#e9d3a0;
+  --tinta:#241a15;--gris:#6f625a;--linea:#e7dcc3;--laca:#2a0c0d;
+  --brush:"Permanent Marker","Comic Sans MS",cursive;--sans:"Instrument Sans",system-ui,sans-serif;--mono:"Courier Prime","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:84px}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}
+
+/* patrón de olas (seigaiha) de su carta */
+.olas{background-color:var(--laca);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23c79a3e' stroke-opacity='.16' stroke-width='1.4'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M6 24a18 18 0 0 1 36 0M12 24a12 12 0 0 1 24 0M18 24a6 6 0 0 1 12 0'/%3E%3Cpath d='M-24 12a24 24 0 0 1 48 0M-18 12a18 18 0 0 1 36 0M-12 12a12 12 0 0 1 24 0M24 12a24 24 0 0 1 48 0M30 12a18 18 0 0 1 36 0M36 12a12 12 0 0 1 24 0'/%3E%3C/g%3E%3C/svg%3E")}
+.olas-cl{background-color:var(--crema);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23c79a3e' stroke-opacity='.18' stroke-width='1.2'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M6 24a18 18 0 0 1 36 0M12 24a12 12 0 0 1 24 0M18 24a6 6 0 0 1 12 0'/%3E%3Cpath d='M-24 12a24 24 0 0 1 48 0M-18 12a18 18 0 0 1 36 0M-12 12a12 12 0 0 1 24 0M24 12a24 24 0 0 1 48 0M30 12a18 18 0 0 1 36 0M36 12a12 12 0 0 1 24 0'/%3E%3C/g%3E%3C/svg%3E")}
+
+.demo{background:var(--tinta);color:var(--oro-cl);text-align:center;font-size:12.5px;font-weight:600;padding:6px 12px}
+
+/* cabecera */
+header.cab{position:sticky;top:0;z-index:40;background:rgba(251,245,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.cab .wrap{display:flex;align-items:center;gap:12px;height:62px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.marca img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--rojo)}
+.marca b{font:22px/1 var(--brush);color:var(--rojo);letter-spacing:.5px}
+.marca small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:3px}
+nav.top{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:15px}
+nav.top a{text-decoration:none}
+nav.top a:hover{color:var(--rojo)}
+.btn-tel{margin-left:auto;width:42px;height:42px;border-radius:50%;background:var(--rojo);color:#fff;display:grid;place-items:center;text-decoration:none;flex:none}
+@media(min-width:861px){.btn-tel{margin-left:6px}}
+@media(max-width:860px){nav.top{display:none}}
+
+/* portada */
+.hero{position:relative;min-height:min(88vh,720px);display:grid;align-items:end;color:#fff;overflow:hidden;background:#140707}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:.62}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,7,7,.15) 0%,rgba(20,7,7,.35) 45%,rgba(20,7,7,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:60px;padding-bottom:42px;display:grid;gap:16px}
+@media(max-width:700px){
+  .hero{display:block;min-height:0}
+  .hero>img{position:relative;height:auto;aspect-ratio:1/1;object-position:50% 50%;opacity:.95}
+  .hero:after{inset:0 0 auto 0;height:100vw;background:linear-gradient(180deg,transparent 55%,#140707 100%)}
+  .hero .wrap{margin-top:-64px;padding-top:0;padding-bottom:36px;background:linear-gradient(180deg,transparent 0,#140707 64px)}
+  .sello{width:104px;height:104px}
+}
+@media(min-width:701px){.hero>img{left:40%;width:60%;opacity:.95;object-position:50% 45%}.hero:after{background:linear-gradient(90deg,#140707 38%,rgba(20,7,7,.55) 48%,rgba(20,7,7,0) 70%)}.hero{align-items:center}.hero .wrap{padding-bottom:60px;width:100%}.hero .wrap>*{max-width:520px}}
+.sello{width:118px;height:118px;border-radius:50%;background:var(--papel);padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.4);border:3px solid var(--oro)}
+.sello img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+.hero h1{font:clamp(38px,9vw,74px)/1.02 var(--brush);margin:0;text-shadow:0 3px 18px rgba(0,0,0,.4)}
+.hero h1 em{font-style:normal;color:#ffcf6b}
+.hero p{margin:0;font-size:17px;max-width:520px;color:#f3e6d6}
+.estado{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:99px;font-size:14px;font-weight:600;width:max-content;max-width:100%}
+.estado i{width:9px;height:9px;border-radius:50%;background:#46d36a;box-shadow:0 0 0 4px rgba(70,211,106,.25)}
+.estado.cerrado i{background:#ff6b5b;box-shadow:0 0 0 4px rgba(255,107,91,.25)}
+.acciones{display:flex;gap:10px;flex-wrap:wrap}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;padding:13px 22px;font-weight:700;text-decoration:none;border:0;font-size:16px}
+.b.rojo{background:var(--rojo);color:#fff}
+.b.claro{background:var(--papel);color:var(--tinta)}
+.b.borde{background:transparent;color:inherit;border:1.5px solid currentColor}
+
+/* la casa */
+.casa{color:#f6e9d4;padding:64px 0 70px}
+.casa .wrap{display:grid;gap:34px}
+@media(min-width:861px){.casa .wrap{grid-template-columns:1.05fr 1fr;align-items:center}}
+.kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--oro)}
+h2{font:clamp(32px,6.5vw,50px)/1.05 var(--brush);margin:6px 0 14px;color:var(--rojo)}
+.casa h2{color:#fff}
+.casa h2 span{color:#ffcf6b}
+.casa p{color:#e9d8c0;margin:0 0 12px}
+.iconos{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.iconos li{background:rgba(255,255,255,.06);border:1px solid rgba(199,154,62,.35);border-radius:16px;padding:14px 10px;text-align:center;font-weight:600;font-size:14px;line-height:1.25}
+.iconos li b{display:block;font-size:26px;margin-bottom:6px}
+.polas{position:relative;height:450px}
+.pola{position:absolute;background:#fffdf7;padding:10px 10px 12px;box-shadow:0 18px 40px rgba(0,0,0,.45);width:62%;color:var(--tinta)}
+.pola img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.pola span{display:block;margin-top:8px;font:italic 15px/1.2 Georgia,serif;color:#5b4636}
+.pola.p1{left:0;top:0;transform:rotate(-4deg)}
+.pola.p2{right:0;top:120px;transform:rotate(5deg);width:56%}
+
+/* carta */
+.carta{padding:64px 0 40px}
+.carta .intro{max-width:640px}
+.carta .intro p{color:#4b3d34;margin:0 0 10px}
+.mas-inline{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--rojo);color:#fff;font-weight:700;font-size:15px;vertical-align:-4px}
+.papel-links{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+.papel-links button{background:var(--papel);border:1px solid var(--linea);border-radius:12px;padding:9px 12px;font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center}
+.chips{position:sticky;top:62px;z-index:20;background:var(--crema);margin:18px -18px 0;padding:12px 18px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--linea)}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--linea);background:var(--papel);border-radius:99px;padding:9px 16px;font-weight:600;font-size:15px;white-space:nowrap;color:var(--tinta)}
+.chip.on{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.filtro{margin:14px 0 4px;background:var(--papel);border:1px solid var(--linea);border-radius:16px;padding:12px 14px}
+.filtro summary{font-weight:700;cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:1px}
+.filtro summary::-webkit-details-marker{display:none}
+.filtro summary span{color:var(--gris);font-weight:500;font-size:14px}
+.alg-lista{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.alg-lista button{border:1.5px solid var(--linea);background:#fff;border-radius:99px;padding:5px 11px 5px 6px;font-size:13.5px;display:flex;align-items:center;gap:6px;color:var(--tinta)}
+.alg-lista button.on{border-color:var(--rojo);background:#fde8e6;text-decoration:line-through}
+.alg{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border-radius:99px;color:#fff;font-size:10.5px;font-weight:700;line-height:1}
+.seccion{padding-top:26px}
+.seccion>h3{font:30px/1.1 var(--brush);color:var(--rojo);margin:6px 0 2px}
+.seccion>.sub{color:var(--gris);font-size:14px;margin:0 0 6px}
+.grupo{margin-top:22px}
+.grupo-cab{display:flex;align-items:end;justify-content:space-between;gap:12px;border-bottom:2px solid var(--oro);padding-bottom:6px}
+.grupo-cab h4{font:22px/1.1 var(--brush);color:var(--rojo-osc);margin:0}
+.grupo-cab img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--papel);box-shadow:0 6px 16px rgba(0,0,0,.18);margin-bottom:-26px;position:relative;z-index:1}
+.grupo .nota-g{font-size:13.5px;color:var(--gris);margin:8px 0 0;font-style:italic}
+.plato{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:13px 0;border-bottom:1px dashed var(--linea);align-items:start}
+.plato.oculto{opacity:.32}
+.plato.oculto .mas{pointer-events:none}
+.plato .n{font-weight:600;font-size:16.5px}
+.plato .d{color:var(--gris);font-size:14px;grid-column:1}
+.plato .as{display:flex;gap:4px;flex-wrap:wrap;grid-column:1;margin-top:3px}
+.plato .der{grid-row:1/span 3;grid-column:2;display:grid;justify-items:end;gap:8px}
+.plato .p{font-weight:700;white-space:nowrap}
+.mas{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--rojo);background:transparent;color:var(--rojo);font-size:21px;line-height:1;display:grid;place-items:center;transition:.15s}
+.mas.con{background:var(--rojo);color:#fff;font-size:15px;font-weight:700}
+.iva{color:var(--gris);font-size:13px;margin:22px 0 0}
+
+/* fotos */
+.fotos{padding:46px 0 56px}
+.tira{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 14px;margin:0 -18px;scrollbar-width:thin}
+.tira figure{flex:none;width:min(72vw,300px);margin:0;scroll-snap-align:start;background:var(--papel);padding:8px 8px 12px;border-radius:6px;box-shadow:0 8px 22px rgba(60,30,10,.14)}
+.tira img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:3px}
+.tira figcaption{font:italic 15px/1.3 Georgia,serif;color:#5b4636;margin-top:8px}
+
+/* chef */
+.chef{padding:60px 0;color:#f3e6d6}
+.chef .wrap{display:grid;gap:26px;align-items:center}
+@media(min-width:861px){.chef .wrap{grid-template-columns:340px 1fr}}
+.chef .foto{background:#fffdf7;padding:10px 10px 12px;transform:rotate(-3deg);box-shadow:0 18px 40px rgba(0,0,0,.45);max-width:320px;position:relative}
+.chef .foto span{display:block;margin-top:8px;font:italic 15px Georgia,serif;color:#5b4636}
+.chef h2{color:#fff}
+.chef p{color:#e9d8c0;margin:0 0 12px}
+
+/* opiniones */
+.opis{padding:60px 0}
+.nota-g5{display:flex;align-items:center;gap:14px;margin:4px 0 22px}
+.nota-g5 b{font:46px/1 var(--brush);color:var(--rojo)}
+.nota-g5 span{color:var(--gris);font-size:14.5px}
+.estrellas{color:#e8a317;letter-spacing:2px;font-size:20px}
+.citas{display:grid;gap:14px}
+@media(min-width:861px){.citas{grid-template-columns:repeat(3,1fr)}}
+blockquote{margin:0;background:var(--papel);border:1px solid var(--linea);border-radius:18px;padding:20px;position:relative}
+blockquote p{margin:0 0 12px;font:italic 17px/1.45 Georgia,serif}
+blockquote cite{font-style:normal;color:var(--gris);font-size:14px}
+
+/* fiestas */
+.fiestas{padding:10px 0 60px}
+.caja{background:var(--rojo);color:#fff;border-radius:26px;padding:26px 22px;display:grid;gap:16px;position:relative;overflow:hidden}
+.caja h2{color:#fff;margin:0}
+.caja p{margin:0;color:#ffe3df}
+.form{display:grid;gap:10px}
+@media(min-width:700px){.form{grid-template-columns:1fr 1fr 1fr}}
+.form label{display:grid;gap:4px;font-size:13px;font-weight:600;color:#ffe3df}
+.form select,.form input{font:inherit;font-size:16px;border:0;border-radius:12px;padding:11px 12px;color:var(--tinta);background:#fff;width:100%}
+.resumen{background:rgba(0,0,0,.18);border-radius:14px;padding:12px 14px;font:15px/1.45 var(--mono);white-space:pre-line;display:none}
+
+/* dónde */
+.donde{color:#f3e6d6;padding:60px 0 64px}
+.donde .wrap{display:grid;gap:26px}
+@media(min-width:861px){.donde .wrap{grid-template-columns:1fr 1fr}}
+.donde h2{color:#fff;margin-bottom:6px}
+.dir{font-size:17px;margin:0 0 18px}
+.telgrande{display:flex;align-items:center;gap:14px;text-decoration:none;margin:0 0 18px}
+.telgrande .ic{width:54px;height:54px;border-radius:50%;background:var(--papel);color:var(--rojo);display:grid;place-items:center;flex:none}
+.telgrande small{display:block;font-size:13px;color:#d8c4a8}
+.telgrande b{font:34px/1.05 var(--brush);color:#fff;letter-spacing:1px}
+.horario{background:rgba(255,255,255,.06);border:1px solid rgba(199,154,62,.35);border-radius:20px;padding:18px}
+.horario h3{margin:0 0 4px;font:24px var(--brush);color:#fff}
+.horario .ahora{font-size:14px;color:#cfe9c9;margin-bottom:10px}
+.horario .ahora.cerrado{color:#ffb4a8}
+.dia{display:flex;justify-content:space-between;padding:9px 10px;border-radius:10px;font-size:15.5px}
+.dia.hoy{background:rgba(255,255,255,.12);font-weight:700}
+.dia .c{color:#ffb4a8}
+.mapa{border-radius:20px;overflow:hidden;border:3px solid rgba(199,154,62,.5);min-height:300px}
+.mapa iframe{width:100%;height:100%;min-height:300px;border:0;display:block;filter:sepia(.15)}
+footer{background:#170606;color:#bfa98f;text-align:center;font-size:13.5px;padding:22px 18px 30px}
+footer a{color:#e9d3a0}
+
+/* barra inferior */
+.barra{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;background:rgba(36,26,21,.96);border-radius:22px;display:grid;grid-template-columns:repeat(4,1fr);padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35);max-width:520px;margin:auto}
+.barra a,.barra button{background:none;border:0;color:#f3e6d6;text-decoration:none;display:grid;justify-items:center;gap:2px;font-size:12px;font-weight:600;padding:7px 0;border-radius:16px;position:relative}
+.barra a:active,.barra button:active{background:rgba(255,255,255,.1)}
+.barra svg{width:22px;height:22px}
+.cuenta{position:absolute;top:2px;right:calc(50% - 22px);background:var(--rojo);color:#fff;border-radius:99px;font-size:11px;min-width:18px;height:18px;display:none;place-items:center;padding:0 5px}
+.cuenta.si{display:grid}
+
+/* la nota (ticket) */
+.velo{position:fixed;inset:0;background:rgba(20,8,6,.55);z-index:60;opacity:0;pointer-events:none;transition:.2s}
+.velo.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:92vh;display:flex;flex-direction:column;transform:translateY(105%);transition:transform .28s ease;max-width:560px;margin:auto}
+.panel.on{transform:none}
+.panel-cab{background:var(--laca);color:#fff;border-radius:22px 22px 0 0;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.panel-cab button{background:none;border:0;color:#fff;font-size:26px;line-height:1}
+.panel-cuerpo{overflow:auto;background:var(--laca);padding:0 14px 14px}
+.ticket{background:#fffdf6;color:#2a211b;font-family:var(--mono);padding:22px 18px 18px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ticket:after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(-45deg,transparent 7px,#fffdf6 0) 0 0/14px 10px,linear-gradient(45deg,transparent 7px,#fffdf6 0) 0 0/14px 10px}
+.t-cab{text-align:center;line-height:1.35;border-bottom:1px dashed #bfb3a3;padding-bottom:12px}
+.t-cab b{font-size:19px;letter-spacing:.18em}
+.t-modo{display:flex;gap:6px;justify-content:center;padding:12px 0;border-bottom:1px dashed #bfb3a3;flex-wrap:wrap}
+.t-modo button{font-family:var(--mono);border:1px solid #bfb3a3;background:none;padding:4px 10px;font-size:14px;color:#2a211b}
+.t-modo button.on{border:2px solid #2a211b;font-weight:700}
+.t-vacia{text-align:center;padding:22px 0;line-height:1.5}
+.t-vacia a{color:#2a211b}
+.t-lin{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:9px 0;border-bottom:1px dotted #d6cbbb;font-size:15px}
+.t-lin .ctl{display:flex;align-items:center;gap:4px}
+.t-lin .ctl button{width:26px;height:26px;border:1px solid #bfb3a3;background:#fff;font-family:var(--mono);font-size:16px;line-height:1;color:#2a211b}
+.t-lin .ctl b{min-width:18px;text-align:center}
+.t-tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px;padding:12px 0 4px;border-top:2px solid #2a211b;margin-top:6px}
+.t-aviso{font-size:13px;color:#6b5d50;text-align:center;margin:10px 0 0}
+.ticket textarea{width:100%;font-family:var(--mono);font-size:15px;border:1px dashed #bfb3a3;background:#fff;padding:8px;margin-top:6px;resize:vertical;min-height:58px}
+.ticket label{font-weight:700;font-size:14px;display:block;margin-top:14px}
+.panel-pie{background:var(--laca);padding:12px 14px calc(14px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.panel-pie .b{font-size:15px;padding:12px}
+.panel-pie .b.rojo{grid-column:1/-1;background:var(--papel);color:var(--tinta)}
+.panel-pie .b.borde{color:#f3e6d6;border-color:rgba(255,255,255,.35)}
+
+/* visor de carta en papel */
+.visor{position:fixed;inset:0;z-index:70;background:rgba(10,4,3,.92);display:none;overflow:auto;padding:54px 10px 20px}
+.visor.on{display:block}
+.visor img{margin:auto;max-width:1100px;width:100%}
+.visor button{position:fixed;top:10px;right:12px;background:var(--papel);border:0;border-radius:99px;padding:8px 14px;font-weight:700}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:var(--tinta);color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;font-weight:600;opacity:0;transition:.2s;z-index:80;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<div class="demo">Demo · propuesta de web para Los Chinos · Alameda de la Sagra</div>
+
+<header class="cab">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="Logo de Los Chinos"><div><b>Los Chinos</b><small>Bar · Cafetería</small></div></a>
+    <nav class="top"><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#chef">El chef</a><a href="#fiestas">Fiestas</a><a href="#donde">Dónde estamos</a></nav>
+    <a class="btn-tel" href="tel:+34925264956" aria-label="Llamar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <img src="img/fachada.jpg" alt="Fachada de Los Chinos de noche, con el cartel iluminado">
+  <div class="wrap">
+    <div class="sello"><img src="img/logo-grande.jpg" alt=""></div>
+    <h1>Dos culturas,<br><em>una misma mesa</em></h1>
+    <p>Auténtica cocina china y raciones de toda la vida en la calle Constitución, 13 de Alameda de la Sagra.</p>
+    <div class="estado" id="estadoHero"><i></i><span></span></div>
+    <div class="acciones"><a class="b rojo" href="#carta">Ver la carta</a><a class="b borde" href="tel:+34925264956">Llamar</a></div>
+  </div>
+</section>
+
+<section class="casa olas" id="casa">
+  <div class="wrap">
+    <div>
+      <div class="kick">La casa · desde diciembre de 2026</div>
+      <h2>Algo diferente <span>llega al pueblo</span></h2>
+      <p>Por la mañana, desayunos con tostadas, huevos benedictinos y café. A mediodía y por la noche, rollitos, kubak, pato asado y tallarines salteados al momento, junto a calamares, torreznos y croquetas caseras.</p>
+      <p>Un bar de pueblo de los de siempre, con cocina china hecha en casa.</p>
+      <ul class="iconos">
+        <li><b>☕</b>Desayunos de 8 a 11</li>
+        <li><b>🥡</b>Pedidos para llevar</li>
+        <li><b>🎉</b>Fiestas y cumpleaños</li>
+      </ul>
+    </div>
+    <div class="polas">
+      <div class="pola p1"><img src="img/fachada.jpg" alt="Fachada"><span>Calle Constitución, 13</span></div>
+      <div class="pola p2"><img src="img/langostinos.jpg" alt="Langostinos Los Chinos"><span>Langostinos «los chinos»</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="carta olas-cl" id="carta">
+  <div class="wrap">
+    <div class="intro">
+      <div class="kick">Toda la carta, con sus precios</div>
+      <h2>La carta</h2>
+      <p>Desayunos, bocadillos, hamburguesas, raciones y auténtica cocina china. Ve apuntando con <span class="mas-inline">+</span> lo que te apetezca: se queda en tu nota, para que llames y lo pidas sin dejarte nada.</p>
+      <div class="papel-links">
+        <button type="button" data-visor="img/carta-cocina.jpg">📄 Carta de cocina en papel</button>
+        <button type="button" data-visor="img/carta-desayunos.jpg">📄 Desayunos y bocadillos en papel</button>
+      </div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <details class="filtro" id="filtro">
+      <summary>¿Alguna alergia? <span id="filtroTxt">Toca para marcar alérgenos</span></summary>
+      <div class="alg-lista" id="algLista"></div>
+    </details>
+    <div id="menu"></div>
+    <p class="iva">Precios con IVA incluido. Todos los productos pueden contener trazas de cualquier alérgeno: si tienes una alergia o intolerancia, pregunta al personal.</p>
+  </div>
+</section>
+
+<section class="fotos">
+  <div class="wrap">
+    <div class="kick">Recién salidos de la cocina</div>
+    <h2>Así se ve en el plato</h2>
+    <div class="tira">
+      <figure><img loading="lazy" src="img/langostinos.jpg" alt=""><figcaption>Langostinos «los chinos», tempurizados con salsa</figcaption></figure>
+      <figure><img loading="lazy" src="img/rollitos.jpg" alt=""><figcaption>Rollitos de primavera</figcaption></figure>
+      <figure><img loading="lazy" src="img/pollo-limon.jpg" alt=""><figcaption>Pollo al limón</figcaption></figure>
+      <figure><img loading="lazy" src="img/cerdo-agridulce.jpg" alt=""><figcaption>Cerdo agridulce</figcaption></figure>
+      <figure><img loading="lazy" src="img/arroz-y-salteado.jpg" alt=""><figcaption>Arroz frito y marisco salteado</figcaption></figure>
+      <figure><img loading="lazy" src="img/croquetas.jpg" alt=""><figcaption>Croquetas caseras con jamón</figcaption></figure>
+      <figure><img loading="lazy" src="img/benedictinos.jpg" alt=""><figcaption>Huevos benedictinos de salmón</figcaption></figure>
+      <figure><img loading="lazy" src="img/gofre.jpg" alt=""><figcaption>Gofre con choco-avellana y helado</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="chef olas" id="chef">
+  <div class="wrap">
+    <div class="foto"><img src="img/chef.jpg" alt="Paul Chen, chef de Los Chinos"><span>Paul Chen, en la cocina</span></div>
+    <div>
+      <div class="kick">El chef</div>
+      <h2>Paul Chen</h2>
+      <p>Paul ha pasado años aprendiendo entre fogones en restaurantes gastronómicos. Ahora ha decidido apostar por Alameda de la Sagra con su propio bar.</p>
+      <p>Quiere unir la cocina china y la española sin perder la cercanía de un bar de pueblo, porque no hace falta estar en una gran ciudad para cocinar con calidad e ilusión.</p>
+    </div>
+  </div>
+</section>
+
+<section class="opis" id="opiniones">
+  <div class="wrap">
+    <div class="kick">Lo que cuentan en Google</div>
+    <h2>Opiniones</h2>
+    <div class="nota-g5"><b>5,0</b><div><div class="estrellas">★★★★★</div><span>8 opiniones en Google (diciembre de 2026)</span></div></div>
+    <div class="citas">
+      <blockquote><p>«Pedimos casi todo comida china y fue increíble cada plato, todo con un toque especial.»</p><cite>Gloria T. · Google</cite></blockquote>
+      <blockquote><p>«Se nota la calidad de la carne y las verduras. Muy buena atención al público.»</p><cite>Inma L. · Google</cite></blockquote>
+      <blockquote><p>«Pedimos para llevar, comida muy rica con mucho sabor. Me encantó el udón.»</p><cite>Blanca D. · Google</cite></blockquote>
+    </div>
+    <div class="acciones" style="margin-top:18px"><a class="b claro" style="border:1px solid var(--linea)" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Los+chinos+bar-cafeter%C3%ADa/@40.0130556,-3.7975,17z/data=!4m6!3m5!1s0xd41f90018d2a97d:0x2702459c1986f7fa!8m2!3d40.0130556!4d-3.7975">Leerlas en Google</a></div>
+  </div>
+</section>
+
+<section class="fiestas" id="fiestas">
+  <div class="wrap">
+    <div class="caja">
+      <div>
+        <div class="kick" style="color:#ffd27a">Fiestas, cumpleaños y comidas de grupo</div>
+        <h2>Reserva tu espacio</h2>
+        <p>Dinos qué celebras, qué día y cuántos sois. Te preparamos el resumen para que lo cuentes en una llamada.</p>
+      </div>
+      <div class="form">
+        <label>¿Qué celebras?<select id="fTipo"><option>Cumpleaños</option><option>Comida o cena de empresa</option><option>Cena de Navidad</option><option>Reunión de amigos</option><option>Otra celebración</option></select></label>
+        <label>¿Qué día?<input type="date" id="fDia"></label>
+        <label>¿Cuántos sois?<input type="number" id="fPax" min="2" max="80" value="10" inputmode="numeric"></label>
+      </div>
+      <div class="resumen" id="fRes"></div>
+      <div class="acciones"><button class="b claro" type="button" id="fBtn">Preparar mi reserva</button><a class="b borde" href="tel:+34925264956">Llamar al 925 26 49 56</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="donde olas" id="donde">
+  <div class="wrap">
+    <div>
+      <div class="kick">Dónde estamos</div>
+      <h2>En la calle Constitución</h2>
+      <p class="dir">C/ Constitución, 13<br>45240 Alameda de la Sagra (Toledo)</p>
+      <a class="telgrande" href="tel:+34925264956"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Para pedir o reservar mesa</small><b>925 26 49 56</b></span></a>
+      <div class="acciones" style="margin-bottom:22px">
+        <a class="b claro" href="tel:+34925264956">Llamar</a>
+        <a class="b borde" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=40.0130556,-3.7975">Cómo llegar</a>
+        <a class="b borde" target="_blank" rel="noopener" href="https://www.instagram.com/loschinos.alamedadelasagra/">Instagram</a>
+      </div>
+      <div class="horario">
+        <h3>Horario</h3>
+        <div class="ahora" id="ahora"></div>
+        <div id="dias"></div>
+      </div>
+    </div>
+    <div class="mapa"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=40.0130556,-3.7975&z=17&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>Los Chinos · Bar Cafetería · C/ Constitución, 13 · Alameda de la Sagra · <a href="tel:+34925264956">925 26 49 56</a><br>Web de demostración. Fotos, carta y horario sacados de su Google y su Instagram (diciembre de 2026).</footer>
+
+<nav class="barra" aria-label="Accesos rápidos">
+  <a href="#carta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 9h7M8 13h7"/></svg>Carta</a>
+  <button type="button" id="abrirNota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Nota<span class="cuenta" id="cuenta">0</span></button>
+  <a href="tel:+34925264956"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
+  <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=40.0130556,-3.7975"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Llegar</a>
+</nav>
+
+<div class="velo" id="velo"></div>
+<div class="panel" id="panel" role="dialog" aria-label="Tu nota para pedir">
+  <div class="panel-cab"><span>🧾 Tu nota para pedir</span><button type="button" id="cerrarNota" aria-label="Cerrar">×</button></div>
+  <div class="panel-cuerpo">
+    <div class="ticket">
+      <div class="t-cab"><b>LOS CHINOS</b><br>bar · cafetería<br>C/ Constitución, 13 · Alameda de la Sagra<br>Tel. 925 26 49 56<br><small id="tFecha"></small></div>
+      <div class="t-modo" id="tModo"><button type="button" data-m="Para tomar aquí" class="on">Para tomar aquí</button><button type="button" data-m="Para llevar">Para llevar</button></div>
+      <div id="tLineas"></div>
+      <label for="tNotas">Notas para la cocina</label>
+      <textarea id="tNotas" placeholder="Sin cebolla, para recoger a las 21:30…"></textarea>
+      <p class="t-aviso">Esto no es un pedido: es tu nota. Llama al bar y pídelo. ¡Gracias!</p>
+    </div>
+  </div>
+  <div class="panel-pie">
+    <a class="b rojo" href="tel:+34925264956">📞 Llamar al 925 26 49 56</a>
+    <button class="b borde" type="button" id="copiar">Copiar nota</button>
+    <button class="b borde" type="button" id="vaciar">Vaciar</button>
+  </div>
+</div>
+
+<div class="visor" id="visor"><button type="button" id="cerrarVisor">Cerrar ×</button><img id="visorImg" alt="Carta en papel de Los Chinos"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* Alérgenos, como en su carta */
+const A={g:["Gluten","#e07a2e","G"],c:["Crustáceos","#1d8fd1","Cr"],h:["Huevos","#efa52b","H"],s:["Soja","#2a9a4a","So"],l:["Lácteos","#7a4a2a","L"],f:["Frutos de cáscara","#d9604f","F"],a:["Apio","#79b83a","Ap"],p:["Pescado","#24407e","P"],k:["Cacahuetes","#c98656","Ca"],m:["Mostaza","#bf9b45","Mo"],e:["Sésamo","#9b8d7f","Sé"],d:["Sulfitos","#8d2a5c","Su"],t:["Altramuces","#e3c12d","Al"],o:["Moluscos","#3bb6c4","Mu"]};
+
+/* La carta real (Google e Instagram, diciembre de 2026): [nombre, descripción, precio, alérgenos, unidad] */
+const CARTA=[
+ {id:"china",t:"Cocina china",sub:"Auténtica cocina china, hecha al momento.",g:[
+  {t:"Entrantes",img:"rollitos.jpg",p:[
+   ["Rollitos de primavera (4 u.)","",4.95,"ghs"],["Rollitos de langostinos (4 u.)","",5.50,"gchs"],["Rollitos nem (4 u.)","",4.95,"gchs"],["Langostinos rebozados (6 u.)","",8.00,"gch"],["Gyozas a la plancha (6 u.)","Con vinagreta de soja",6.00,"gsed"],["Sopa de maíz","",4.50,"h"],["Sopa agripicante","",4.50,"ghs"]]},
+  {t:"Arroz",img:"arroz-y-salteado.jpg",p:[
+   ["Arroz frito con marisco y salsa XO","",6.50,"gchsapo"],["Arroz frito tres delicias","",5.25,"gchs"],["Arroz frito con ternera y soja","",5.95,"ghs"],["Arroz frito con ternera y trufa","",6.75,"ghsf"]]},
+  {t:"Kubak",p:[["Kubak de ternera","",8.50,"gso"],["Kubak de marisco","",8.95,"gcso"],["Kubak vegano","",6.50,"gs"]]},
+  {t:"Tallarines",p:[["Noodles con ternera al estilo cantonés","",6.95,"ghso"],["Noodles con marisco al estilo cantonés","",7.25,"gchso"],["Udon con marisco y salsa de la casa","",7.95,"gcsao"]]},
+  {t:"Ternera",p:[["Ternera con salsa de ostras","",9.50,"gsamo"],["Ternera con chile","Ligeramente picante",9.50,"gs"],["Ternera con salsa de pimienta","",9.50,"gsa"],["Ternera con bambú y setas","",9.75,"gso"],["Tiras de ternera caramelizada","",8.50,"ghs"]]},
+  {t:"Pollo",img:"pollo-limon.jpg",p:[["Pollo al limón","",7.25,"gh"],["Palomitas de pollo caramelizado","",7.50,"ghs"],["Pollo con almendras","",7.50,"gsf"],["Pollo al curry","",8.00,"gsam"],["Pollo kung pao","",7.50,"gsk"]]},
+  {t:"Mariscos",img:"langostinos.jpg",p:[["Marisco salteado con jengibre y cebolleta","",9.75,"gcso"],["Langostinos al curry rojo","",9.95,"cp"],["Langostinos «los chinos»","Tempurizados con salsa. El plato de la casa",9.50,"gcha"],["Familia feliz","",8.95,"gcso"]]},
+  {t:"Platos especiales",img:"cerdo-agridulce.jpg",p:[["Pato asado entero","Con crepes, pepino, cebolleta y salsa hoisin",20.00,"gsae"],["Medio pato asado","Con crepes, pepino, cebolleta y salsa hoisin",12.00,"gsae"],["Beef Mongolian","4 medallones de solomillo de ternera",18.95,"gs"],["Cerdo agridulce","",8.50,"ghsd"]]},
+  {t:"Complementos",p:[["Pan de gambas","",1.50,"gc"],["Pan chino","",1.50,"gl"]]}
+ ]},
+ {id:"tradicion",t:"Tradición española",sub:"Que no se pierda la tradición: raciones y platos de siempre.",g:[
+  {t:"Raciones",img:"croquetas.jpg",p:[
+   ["Croquetas caseras","Precio por unidad",1.50,"ghl","ud."],["Boquerones en vinagre","",9.00,"pd"],["Alitas fritas","",8.00,"g"],["Callos a la toledana","",9.00,"g"],["Gambas al ajillo","",10.00,"cd"],["Huevos rotos con gambas al ajillo","",10.50,"chd"],["Huevos rotos con jamón","",8.50,"h"],["Bravas o braviolis","",7.00,"gha"],["Ensaladilla de la casa","",6.00,"hpm"],["Carpaccio de salmón curado","",10.00,"p"],["Oreja","",9.00,""],["Torreznos","",8.00,""],["Fritura de pescado","Con ensalada",18.00,"gcapo"],["Boquerones rebozados","",10.00,"ghp"],["Calamares a la romana","",12.00,"ghpo"],["Puntilla","",10.00,"gpo"],["Rejos","",10.00,"gpo"],["Rabas","",10.00,"ghpo"],["Tequeños (6 u.)","",7.50,"gl"],["Queso frito (10 u.)","",7.50,"ghl"],["Nuggets con patatas","",8.00,"gh"]]},
+  {t:"Platos completos",p:[["Pollo empanado y gratinado","Con salsa tártara, ensalada y patatas fritas",9.00,"ghlam"],["Solomillo de ternera braseado","Con salsa de pimienta, patatas y ensalada",16.00,"glad"],["Sepia a la plancha","Con ensalada y patatas",12.50,"apo"]]},
+  {t:"Ensaladas",p:[["Ensalada César","",8.00,"ghlapm"],["Ensalada mixta","",6.50,"hap"]]}
+ ]},
+ {id:"desayunos",t:"Desayunos",sub:"De 8:00 a 11:00.",g:[
+  {t:"Tostadas",p:[["Tomate y AOVE","",2.50,"g"],["Tomate, AOVE y jamón serrano","",5.00,"g"],["Huevo revuelto y jamón serrano","",5.50,"gh"],["Huevo revuelto, jamón cocido y queso manchego","",5.50,"ghl"],["Huevo revuelto, bacon y cebolla frita","",5.00,"gh"],["Philadelphia, salmón curado y mantequilla","",7.00,"glp"],["Tortilla de patata del día","",5.00,"gh"],["Ensaladilla de la casa","",4.00,"ghpm"]]},
+  {t:"Huevos benedictinos (2 u.)",img:"benedictinos.jpg",p:[["Benedictinos de bacon","Bacon, huevo escalfado y salsa holandesa",7.00,"ghla"],["Benedictinos de salmón","Salmón curado, huevo escalfado y salsa holandesa",8.00,"ghlap"],["Benedictinos de jamón","Jamón serrano, huevo escalfado y salsa holandesa",7.00,"ghla"]]},
+  {t:"Sándwiches",p:[["Mixto","",3.50,"gl"],["Mixto doble","",5.50,"gl"],["Cubano","",4.25,"glm"]]}
+ ]},
+ {id:"bocatas",t:"Bocadillos y burgers",sub:"Bocadillos, hamburguesas y perritos.",g:[
+  {t:"Bocadillos",p:[["El Marinero","Calamares, alioli y lima",6.50,"ghpo"],["El Matón","Solomillo de ternera, pimientos, cebolla y queso",7.50,"gl"],["El Pecador","Tortilla, cebolla, chorizo, queso y tomate rallado",6.00,"ghl"],["El Mallorquín","Pechuga a la plancha, queso, sobrasada y cebolla",6.00,"gl"],["El resto","Jamón, chorizo…",5.50,"g"]]},
+  {t:"Hamburguesas",nota:"Pan blanco o brioche. Todas llevan ensalada y patatas.",p:[["La Macarra","Doble carne smash, cheddar, bacon, salsa «los chinos», cebolla picada y pepinillo",10.50,"ghlme"],["La Trufona","Doble carne smash, cheddar, huevo frito y salsa de trufa",10.50,"ghlme"],["La Crujiente","Pollo rebozado, tomate, bacon, queso y salsa tártara",8.50,"ghlme"],["La Canalla","Pollo rebozado, bacon, queso, salsa barbacoa, alioli y cebolla frita",8.50,"ghlme"]]},
+  {t:"Perritos calientes",p:[["Perrito","Salchicha, salsa y cebolla frita",2.00,"gam"],["Extra de bacon y queso","",1.50,"l"],["Extra de queso manchego rallado","",1.00,"l"],["Extra de patata paja","",0.50,""],["Extra de salchicha","",1.00,"s"],["Patatas fritas aparte","",1.00,""]]},
+  {t:"Para acompañar",p:[["Patatas trufadas","",8.00,"h"],["Bacon cheese fries","",8.00,"l"]]}
+ ]},
+ {id:"postres",t:"Postres y bebidas",sub:"Para terminar, o para acompañar.",g:[
+  {t:"Postres",img:"gofre.jpg",p:[["Coulant de chocolate con helado","",6.00,"ghsl"],["Tarta de queso","",6.00,"ghl"],["Gofre con choco-avellana y helado","",6.00,"ghslf"],["Sorbete de limón","",4.50,"d"]]},
+  {t:"Bebidas",p:[["Fanta, Coca-Cola o Sprite","",2.00,""],["Nestea o Aquarius","",2.20,""],["Cerveza 33 cl, 0,0, con limón o tinto de verano","",2.50,"gd"],["Cerveza china","",3.00,"gd"],["Leche de coco china","",2.50,""],["Refresco de té chino","",2.20,""],["Agua","",1.50,""]]}
+ ]}
+];
+
+const $=s=>document.querySelector(s);
+const eur=n=>n.toFixed(2).replace(".",",")+" €";
+let todos=[];CARTA.forEach(s=>s.g.forEach(g=>g.p.forEach(p=>todos.push({s:s.id,n:p[0],d:p[1],pr:p[2],a:p[3],u:p[4]||""}))));
+todos.forEach((p,i)=>p.i=i);
+
+/* nota guardada en el móvil */
+let nota=JSON.parse(localStorage.getItem("lc-nota")||"{}");
+let modo=localStorage.getItem("lc-modo")||"Para tomar aquí";
+let sinAlg=new Set();
+const guardar=()=>{localStorage.setItem("lc-nota",JSON.stringify(nota));localStorage.setItem("lc-modo",modo)};
+
+function algHTML(a){return [...a].map(k=>`<span class="alg" style="background:${A[k][1]}" title="${A[k][0]}">${A[k][2]}</span>`).join("")}
+
+function pintarCarta(){
+  $("#chips").innerHTML=CARTA.map((s,k)=>`<button class="chip${k?"":" on"}" data-ir="${s.id}">${s.t}</button>`).join("");
+  let idx=0;
+  $("#menu").innerHTML=CARTA.map(s=>`<div class="seccion" id="s-${s.id}"><h3>${s.t}</h3><p class="sub">${s.sub}</p>${s.g.map(g=>`<div class="grupo"><div class="grupo-cab"><h4>${g.t}</h4>${g.img?`<img loading="lazy" src="img/${g.img}" alt="">`:""}</div>${g.nota?`<p class="nota-g">${g.nota}</p>`:""}${g.p.map(()=>{const p=todos[idx++];return `<div class="plato" data-i="${p.i}"><div class="n">${p.n}</div>${p.d?`<div class="d">${p.d}</div>`:""}${p.a?`<div class="as">${algHTML(p.a)}</div>`:""}<div class="der"><span class="p">${eur(p.pr)}${p.u?` <small>/${p.u}</small>`:""}</span><button class="mas" type="button" aria-label="Añadir ${p.n}" data-add="${p.i}">+</button></div></div>`}).join("")}</div>`).join("")}</div>`).join("");
+  $("#algLista").innerHTML=Object.entries(A).map(([k,v])=>`<button type="button" data-alg="${k}"><span class="alg" style="background:${v[1]}">${v[2]}</span>${v[0]}</button>`).join("");
+  pintarBotones();
+}
+function pintarBotones(){
+  document.querySelectorAll("[data-add]").forEach(b=>{const q=nota[b.dataset.add]||0;b.textContent=q?q:"+";b.classList.toggle("con",!!q)});
+  const n=Object.values(nota).reduce((a,b)=>a+b,0);
+  $("#cuenta").textContent=n;$("#cuenta").classList.toggle("si",n>0);
+}
+function filtrar(){
+  document.querySelectorAll(".plato").forEach(el=>{const p=todos[el.dataset.i];el.classList.toggle("oculto",[...sinAlg].some(k=>p.a.includes(k)))});
+  $("#filtroTxt").textContent=sinAlg.size?`Atenuando platos con: ${[...sinAlg].map(k=>A[k][0].toLowerCase()).join(", ")}`:"Toca para marcar alérgenos";
+}
+document.addEventListener("click",e=>{
+  const ir=e.target.closest("[data-ir]");
+  if(ir){$("#s-"+ir.dataset.ir).scrollIntoView({behavior:"smooth"});}
+  const add=e.target.closest("[data-add]");
+  if(add){const i=add.dataset.add;nota[i]=(nota[i]||0)+1;guardar();pintarBotones();toast(`Apuntado: ${todos[i].n}`);}
+  const al=e.target.closest("[data-alg]");
+  if(al){const k=al.dataset.alg;sinAlg.has(k)?sinAlg.delete(k):sinAlg.add(k);al.classList.toggle("on");filtrar();}
+  const vs=e.target.closest("[data-visor]");
+  if(vs){$("#visorImg").src=vs.dataset.visor;$("#visor").classList.add("on");}
+});
+/* chip activo según la sección que se ve */
+const obs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=en.target.id.slice(2);document.querySelectorAll(".chip").forEach(c=>{const on=c.dataset.ir===id;c.classList.toggle("on",on);if(on)c.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"})})}}),{rootMargin:"-45% 0px -50% 0px"});
+
+/* la nota */
+function pintarNota(){
+  const d=new Date();$("#tFecha").textContent=d.toLocaleDateString("es-ES")+" "+d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"});
+  document.querySelectorAll("#tModo button").forEach(b=>b.classList.toggle("on",b.dataset.m===modo));
+  const ids=Object.keys(nota).filter(i=>nota[i]>0);
+  if(!ids.length){$("#tLineas").innerHTML=`<div class="t-vacia"><b>NOTA EN BLANCO</b><br>Abre la carta y apunta con el + lo que quieras pedir.<br><br><a href="#carta" id="irCarta">Ir a la carta</a></div>`;return}
+  let tot=0;
+  $("#tLineas").innerHTML=ids.map(i=>{const p=todos[i],q=nota[i],s=p.pr*q;tot+=s;return `<div class="t-lin"><div class="ctl"><button type="button" data-menos="${i}">−</button><b>${q}</b><button type="button" data-mas="${i}">+</button></div><div>${p.n}</div><div>${eur(s)}</div></div>`}).join("")+`<div class="t-tot"><span>TOTAL</span><span>${eur(tot)}</span></div>`;
+}
+function abrir(){pintarNota();$("#panel").classList.add("on");$("#velo").classList.add("on")}
+function cerrar(){$("#panel").classList.remove("on");$("#velo").classList.remove("on")}
+$("#abrirNota").onclick=abrir;$("#cerrarNota").onclick=cerrar;$("#velo").onclick=cerrar;
+$("#panel").addEventListener("click",e=>{
+  const m=e.target.closest("[data-mas]"),n=e.target.closest("[data-menos]"),md=e.target.closest("[data-m]");
+  if(m){nota[m.dataset.mas]++;}
+  if(n){const i=n.dataset.menos;nota[i]--;if(nota[i]<=0)delete nota[i];}
+  if(md){modo=md.dataset.m;}
+  if(e.target.id==="irCarta"){cerrar();}
+  if(m||n||md){guardar();pintarNota();pintarBotones();}
+});
+$("#tNotas").value=localStorage.getItem("lc-notas")||"";
+$("#tNotas").oninput=e=>localStorage.setItem("lc-notas",e.target.value);
+$("#vaciar").onclick=()=>{nota={};$("#tNotas").value="";localStorage.removeItem("lc-notas");guardar();pintarNota();pintarBotones();toast("Nota vacía")};
+$("#copiar").onclick=async()=>{
+  const ids=Object.keys(nota).filter(i=>nota[i]>0);
+  if(!ids.length){toast("La nota está vacía");return}
+  let tot=0;const lin=ids.map(i=>{const s=todos[i].pr*nota[i];tot+=s;return `${nota[i]} x ${todos[i].n} · ${eur(s)}`});
+  const txt=`Pedido para Los Chinos (${modo.toLowerCase()})\n${lin.join("\n")}\nTotal: ${eur(tot)}${$("#tNotas").value?`\nNotas: ${$("#tNotas").value}`:""}`;
+  try{await navigator.clipboard.writeText(txt);toast("Nota copiada")}catch{toast("No se pudo copiar")}
+};
+$("#cerrarVisor").onclick=()=>$("#visor").classList.remove("on");
+let tt;function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>el.classList.remove("on"),1600)}
+
+/* horario real (Google) */
+const H={0:[8,17],1:[8,23],2:null,3:[8,23],4:[8,23],5:[8,23],6:[8,23]};
+const DIAS=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+function hh(h){return String(h).padStart(2,"0")+":00"}
+function estado(){
+  const d=new Date(),dia=d.getDay(),h=d.getHours()+d.getMinutes()/60,r=H[dia];
+  if(r&&h>=r[0]&&h<r[1])return{abierto:true,txt:`Abierto ahora · cierra a las ${hh(r[1])}`};
+  for(let k=0;k<8;k++){const dd=(dia+k)%7,rr=H[dd];if(!rr)continue;if(k===0&&h<rr[0])return{abierto:false,txt:`Cerrado · abre hoy a las ${hh(rr[0])}`};if(k>0)return{abierto:false,txt:`Cerrado · abre ${k===1?"mañana":"el "+DIAS[dd].toLowerCase()} a las ${hh(rr[0])}`}}
+}
+function pintarHorario(){
+  const e=estado(),hoy=new Date().getDay();
+  $("#estadoHero span").textContent=e.txt;$("#estadoHero").classList.toggle("cerrado",!e.abierto);
+  $("#ahora").textContent=(e.abierto?"● ":"○ ")+e.txt;$("#ahora").classList.toggle("cerrado",!e.abierto);
+  $("#dias").innerHTML=[1,2,3,4,5,6,0].map(k=>`<div class="dia${k===hoy?" hoy":""}"><span>${DIAS[k]}</span><span${H[k]?"":' class="c"'}>${H[k]?hh(H[k][0])+" – "+hh(H[k][1]):"Cerrado"}</span></div>`).join("");
+}
+
+/* fiestas */
+const man=new Date();man.setDate(man.getDate()+7);$("#fDia").value=man.toISOString().slice(0,10);$("#fDia").min=new Date().toISOString().slice(0,10);
+$("#fBtn").onclick=()=>{
+  const f=new Date($("#fDia").value+"T12:00");const dia=isNaN(f)?"(elige el día)":f.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"});
+  const aviso=!isNaN(f)&&f.getDay()===2?"\nOjo: los martes el bar cierra. Pregunta si lo pueden abrir para vosotros.":"";
+  $("#fRes").style.display="block";
+  $("#fRes").textContent=`RESERVA DE ESPACIO\n${$("#fTipo").value}\n${dia}\n${$("#fPax").value} personas${aviso}\n\nLlama al 925 26 49 56 y cuéntaselo así.`;
+};
+
+pintarCarta();pintarHorario();setInterval(pintarHorario,60000);
+document.querySelectorAll(".seccion").forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>
